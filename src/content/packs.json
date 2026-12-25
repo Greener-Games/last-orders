@@ -1,0 +1,1309 @@
+[
+  {
+    "id": "pack.grudge-match",
+    "name": "Grudge Match",
+    "tagline": "Duels, rivalries and grudges that last all night.",
+    "mode": "solo",
+    "minPlayers": 4,
+    "intensity": 3,
+    "price": "standard",
+    "adult": false,
+    "prominentSkip": false,
+    "colour": "sky",
+    "cards": [
+      {
+        "id": "grudge.001",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} vs {p2}: whoever has been to more countries wins. Loser drinks 1."
+      },
+      {
+        "id": "grudge.002",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} vs {p2}: odds or evens, on three. Loser drinks 1."
+      },
+      {
+        "id": "grudge.003",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} vs {p2}: first to find a coin wins. Loser drinks 1."
+      },
+      {
+        "id": "grudge.004",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} vs {p2}: hold a plank. First to drop drinks 1."
+      },
+      {
+        "id": "grudge.005",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} vs {p2}: first to name five football grounds wins. Loser drinks 1."
+      },
+      {
+        "id": "grudge.006",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1}: pick your rival for tonight. You both drink 1 to make it official."
+      },
+      {
+        "id": "grudge.007",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: thumb war. Loser drinks 2."
+      },
+      {
+        "id": "grudge.008",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: whoever has more unread emails drinks 2."
+      },
+      {
+        "id": "grudge.009",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 3,
+        "text": "{p1} vs {p2}: arm wrestle. Loser drinks 3. Either of you can forfeit for 1 instead."
+      },
+      {
+        "id": "grudge.010",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: each share a fact about the other that nobody knows. {p3} picks the better one. Loser drinks 2."
+      },
+      {
+        "id": "grudge.011",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: whoever has the higher screen time this week drinks 2."
+      },
+      {
+        "id": "grudge.012",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: coin flip, but talk trash first. Loser drinks 2."
+      },
+      {
+        "id": "grudge.013",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: name one thing the other definitely can't do. {p3} picks the better burn. Loser drinks 2."
+      },
+      {
+        "id": "grudge.014",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming footballers. First to stall drinks 2."
+      },
+      {
+        "id": "grudge.015",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: whoever has less phone battery drinks 2."
+      },
+      {
+        "id": "grudge.016",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: each guess the other's number from 1 to 10. If neither of you gets it, you both drink 2."
+      },
+      {
+        "id": "grudge.017",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns paying each other one-word compliments. First to stall or laugh drinks 2."
+      },
+      {
+        "id": "grudge.018",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: each hum a song. {p3} guesses both. Whoever's song isn't guessed drinks 2."
+      },
+      {
+        "id": "grudge.019",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: name a film from every decade back to the 1970s. First to stall drinks 2."
+      },
+      {
+        "id": "grudge.020",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: stand on one leg. First to wobble drinks 2."
+      },
+      {
+        "id": "grudge.021",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: say the months of the year backwards. Slowest drinks 2."
+      },
+      {
+        "id": "grudge.022",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: double or nothing. Rock, paper, scissors. Loser drinks 2, then picks their next opponent."
+      },
+      {
+        "id": "grudge.023",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} and {p2} are now Rivals. For 15 cards, whenever one drinks, the other drinks 1 too.",
+        "expiresAfter": 15
+      },
+      {
+        "id": "grudge.024",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} and {p2}: neither of you may speak directly to the other. Break it and you both drink 2.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "grudge.025",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} must contradict everything {p2} says. Miss one and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "grudge.026",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} is the Champion. Anyone can challenge them to rock, paper, scissors at any time. Loser drinks 1.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "grudge.027",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} and {p2} must copy each other's posture. Whoever breaks first drinks 2.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "grudge.028",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} can veto one card in the next 10. Whoever the vetoed card names drinks 1 anyway.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "grudge.029",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} is the Referee for 10 cards. Every duel result goes through them, and they can overrule one.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "grudge.030",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1} owes {p2} a drink. {p2} can call it in any time in the next 10 cards.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "grudge.031",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} has the Golden Thumb. Put your thumb on the table any time in the next 12 cards. Last to copy drinks 2.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "grudge.032",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} and {p2}: argue opposite sides of \"pineapple on pizza\". {p3} picks the loser. Loser drinks 2.",
+        "duration": 30
+      },
+      {
+        "id": "grudge.033",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1}: give every other player a reason to drink. Any reason {p2} rejects, you drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "grudge.034",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming car brands. First to stall drinks 2.",
+        "duration": 30
+      },
+      {
+        "id": "grudge.035",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1}: name six people here and one fact about each. Fail and drink 2.",
+        "duration": 20
+      },
+      {
+        "id": "grudge.036",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: build the tallest stack of coasters or coins. Shortest stack drinks 2.",
+        "duration": 45
+      },
+      {
+        "id": "grudge.037",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1}: point at who you'd want on your pub quiz team. They pick someone to drink 1.",
+        "duration": 20
+      },
+      {
+        "id": "grudge.038",
+        "type": "vote",
+        "intensity": 4,
+        "minPlayers": 5,
+        "drinkUnits": 2,
+        "text": "Vote: who's the most competitive person here? Winner drinks 2 and has to win the next duel or drink 2 again."
+      },
+      {
+        "id": "grudge.039",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 5,
+        "drinkUnits": 2,
+        "text": "Vote: who'd last longest without their phone? Everyone else drinks 2."
+      },
+      {
+        "id": "grudge.040",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 5,
+        "drinkUnits": 2,
+        "text": "Vote: who's the worst loser in the room? Winner drinks 2. Prove them right."
+      },
+      {
+        "id": "grudge.041",
+        "type": "vote",
+        "intensity": 4,
+        "minPlayers": 5,
+        "drinkUnits": 2,
+        "text": "Vote: who's been carried by the group tonight? Winner drinks 2."
+      },
+      {
+        "id": "grudge.042",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd win an actual arm wrestle, {p1} or {p2}? Whoever gets fewer votes drinks 2."
+      },
+      {
+        "id": "grudge.043",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 5,
+        "drinkUnits": 2,
+        "text": "Vote: who's the sorest winner here? Winner drinks 2."
+      },
+      {
+        "id": "grudge.044",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1}: challenge anyone here to anything. Loser drinks 2."
+      },
+      {
+        "id": "grudge.045",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1}: pick two people to duel on your behalf. If your pick loses, you drink 2."
+      },
+      {
+        "id": "grudge.046",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 3,
+        "text": "{p1}: drink 3, or name someone to drink 2 and take your next card."
+      },
+      {
+        "id": "grudge.047",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1}: name the person you've beaten most tonight. They drink 2. Haven't beaten anyone? You drink 2."
+      },
+      {
+        "id": "grudge.048",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1}: call {p2} out for anything they've done this game. {p3} decides if it sticks. Loser drinks 2."
+      },
+      {
+        "id": "grudge.049",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 1,
+        "text": "{p1}: if you've won something tonight, hand out 2 drinks. If not, drink 1 and pick a rival."
+      },
+      {
+        "id": "grudge.050",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "{p1}: raise your glass. {p2} and {p3} race to copy you. Last one drinks 2."
+      }
+    ]
+  },
+  {
+    "id": "pack.nightcap",
+    "name": "Nightcap",
+    "tagline": "Flirty, warm and late-night. For couples, one or many.",
+    "mode": "team",
+    "minPlayers": 2,
+    "intensity": 3,
+    "price": "standard",
+    "adult": false,
+    "prominentSkip": true,
+    "colour": "rose",
+    "cards": [
+      {
+        "id": "night.001",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's {teammate}'s coffee order? Wrong and you drink 2."
+      },
+      {
+        "id": "night.002",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's {teammate}'s go-to takeaway order? Wrong and you drink 2."
+      },
+      {
+        "id": "night.003",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name the last film you watched together. Wrong and you both drink 2."
+      },
+      {
+        "id": "night.004",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what would {teammate} order at a fancy restaurant? Wrong and you drink 2."
+      },
+      {
+        "id": "night.005",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name {teammate}'s most-played song. Wrong and you drink 2."
+      },
+      {
+        "id": "night.006",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: guess {teammate}'s biggest pet peeve. Wrong and you drink 2."
+      },
+      {
+        "id": "night.007",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what was {teammate} wearing when you first met? Wrong and you drink 2. Right and they drink 2 for being predictable."
+      },
+      {
+        "id": "night.008",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name {teammate}'s best friend from school. Wrong and you drink 2."
+      },
+      {
+        "id": "night.009",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what would {teammate} save first in a fire? Wrong and you drink 2."
+      },
+      {
+        "id": "night.010",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what song would {teammate} pick for your first dance? Wrong and you drink 2."
+      },
+      {
+        "id": "night.011",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what does {teammate} actually complain about most? They decide if you're right. Wrong and you drink 2."
+      },
+      {
+        "id": "night.012",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who's the better cook? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "night.013",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who's more likely to cry at a film? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "night.014",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: name your ideal night in, on three. Different answers and you both drink 2."
+      },
+      {
+        "id": "night.015",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: name each other's worst habit, on three. Same answer and nobody drinks. Different and you both drink 2."
+      },
+      {
+        "id": "night.016",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who's more dramatic? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "night.017",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who said \"I love you\" first? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "night.018",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: name each other's most-used emoji. Wrong and you drink 2."
+      },
+      {
+        "id": "night.019",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: guess how many months you've been together, on three. Whoever's further off drinks 2."
+      },
+      {
+        "id": "night.020",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who remembers your first date better? {teammate} tells it, {p1} corrects it. Whoever loses the argument drinks 2."
+      },
+      {
+        "id": "night.021",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who made the first move? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "night.022",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: tell {teammate} your favourite memory of the two of you."
+      },
+      {
+        "id": "night.023",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: describe your perfect lazy Sunday with {teammate}."
+      },
+      {
+        "id": "night.024",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: tell {teammate} one thing they did this week that you noticed."
+      },
+      {
+        "id": "night.025",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: show {teammate} the photo of them you like most."
+      },
+      {
+        "id": "night.026",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: tell {teammate} one thing you'd like the two of you to do this year."
+      },
+      {
+        "id": "night.027",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: tell {teammate} the exact moment you knew you fancied them."
+      },
+      {
+        "id": "night.028",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: tell {teammate} the first thing you noticed about them."
+      },
+      {
+        "id": "night.029",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: give {teammate} a compliment you've never said out loud, or drink 2."
+      },
+      {
+        "id": "night.030",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: whisper something to {teammate}. Nobody else gets to know."
+      },
+      {
+        "id": "night.031",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: describe {teammate} in three words. If they'd have picked the same three, they drink 2."
+      },
+      {
+        "id": "night.032",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's the most attractive thing {teammate} does without realising? Can't say? Drink 2."
+      },
+      {
+        "id": "night.033",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: plan your next date out loud. {teammate} says yes or makes a counter-offer."
+      },
+      {
+        "id": "night.034",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: offer {teammate} a slow dance to one chorus. You hum it. If they'd rather not, you drink 2."
+      },
+      {
+        "id": "night.035",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{teammate}: you choose. A kiss on the hand from {p1}, or {p1} drinks 2."
+      },
+      {
+        "id": "night.036",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: offer {teammate} a kiss, now or later tonight. Entirely their call. If they'd rather not, nobody drinks."
+      },
+      {
+        "id": "night.037",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} can't say {teammate}'s name for 12 cards. Slip up and drink 1.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "night.038",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} and {teammate}: pet names only for 10 cards. Use a real name and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "night.039",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} and {teammate}: only compliments between you for 12 cards. Anything else costs 1.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "night.040",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} has to start every sentence to {teammate} with \"Darling\" for 8 cards. Forget and drink 1.",
+        "expiresAfter": 8
+      },
+      {
+        "id": "night.041",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} answers every question for {teammate} for 10 cards. Get one wrong and you both drink 2.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "night.042",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{teammate}: you may hold {p1}'s hand for the next 10 cards. Whoever lets go first drinks 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "night.043",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name five things {teammate} loves. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "night.044",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: agree on a name for a pet you'll never get. Fail and you both drink 2.",
+        "duration": 45
+      },
+      {
+        "id": "night.045",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: agree on a holiday destination. Fail and you both drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "night.046",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: make {teammate} laugh. Fail and drink 2.",
+        "duration": 60
+      },
+      {
+        "id": "night.047",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: hold eye contact with {teammate}. Look away or laugh and drink 2.",
+        "duration": 45
+      },
+      {
+        "id": "night.048",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: list things you find attractive about {teammate}. Fewer than five and you drink 1.",
+        "duration": 30
+      },
+      {
+        "id": "night.049",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: try your best chat-up line on {teammate}. No smile and you drink 1.",
+        "duration": 30
+      },
+      {
+        "id": "night.050",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: tell the story of how you met {teammate} like a film trailer. No smile and you drink 2.",
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "pack.opening-round",
+    "name": "Opening Round",
+    "tagline": "The easy-going starter. Quick dares, daft duels, nothing too wild.",
+    "mode": "solo",
+    "minPlayers": 2,
+    "intensity": 2,
+    "price": "free",
+    "adult": false,
+    "prominentSkip": false,
+    "colour": "brass",
+    "cards": [
+      {
+        "id": "base.001",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, show {p2} the last photo in your camera roll, or drink 2."
+      },
+      {
+        "id": "base.002",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, drink 2 and pick someone to drink with you."
+      },
+      {
+        "id": "base.003",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, name three things in this room that start with the same letter. Fail and drink 2."
+      },
+      {
+        "id": "base.004",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}, give {p2} a genuine compliment. Make it a good one."
+      },
+      {
+        "id": "base.005",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}, do your best impression of {p2}. If nobody guesses who it is, drink 2."
+      },
+      {
+        "id": "base.006",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}, tell everyone something you're weirdly good at. Can't think of one? Drink 1."
+      },
+      {
+        "id": "base.007",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, answer {p2}'s next question honestly, or drink 2."
+      },
+      {
+        "id": "base.008",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}, hand your drink to {p2}. You get it back in three cards."
+      },
+      {
+        "id": "base.009",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, read out your most recent text message, or drink 2. Work messages are exempt."
+      },
+      {
+        "id": "base.010",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}, invent a house rule for the next three cards. Everyone has to follow it."
+      },
+      {
+        "id": "base.011",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}, name the worst film you've ever genuinely enjoyed. If {p2} has seen it too, you both drink 1."
+      },
+      {
+        "id": "base.012",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, name a crisp flavour for every letter of your first name. Stall and drink 2."
+      },
+      {
+        "id": "base.013",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, describe your perfect Saturday. If {p2} calls it boring, drink 2."
+      },
+      {
+        "id": "base.014",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}, say the last thing you bought online. Embarrassing? Drink 1 anyway."
+      },
+      {
+        "id": "base.015",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, guess {p2}'s middle name. Wrong and you drink 2. Right and {p2} drinks 2."
+      },
+      {
+        "id": "base.016",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}, do a celebrity walk across the room. If {p2} can't guess who, you both drink 1."
+      },
+      {
+        "id": "base.017",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}, say the alphabet backwards from M. Stall and drink 2."
+      },
+      {
+        "id": "base.018",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}, swap seats with {p2}."
+      },
+      {
+        "id": "base.019",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}, pick who here would last longest on a desert island. They hand out 2 drinks."
+      },
+      {
+        "id": "base.020",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}, what's your go-to karaoke song? Sing the first line or drink 1."
+      },
+      {
+        "id": "base.021",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: staring contest. Loser drinks 2."
+      },
+      {
+        "id": "base.022",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: rock, paper, scissors, best of three. Loser drinks 2."
+      },
+      {
+        "id": "base.023",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming countries. First to stall drinks 2."
+      },
+      {
+        "id": "base.024",
+        "type": "duel",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: whoever has the lower phone battery drinks 2."
+      },
+      {
+        "id": "base.025",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: {p3} picks a topic. Talk for 20 seconds each without saying \"um\". {p3} judges, loser drinks 2."
+      },
+      {
+        "id": "base.026",
+        "type": "duel",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} vs {p2}: whoever's birthday comes up next drinks 1."
+      },
+      {
+        "id": "base.027",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming breakfast cereals. First to stall drinks 2."
+      },
+      {
+        "id": "base.028",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: first to touch something blue wins. Loser drinks 2."
+      },
+      {
+        "id": "base.029",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: each tell {p3} a fact. {p3} picks the better one. Loser drinks 2."
+      },
+      {
+        "id": "base.030",
+        "type": "duel",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} vs {p2}: whoever arrived last tonight drinks 1."
+      },
+      {
+        "id": "base.031",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: thumb war. Loser drinks 2."
+      },
+      {
+        "id": "base.032",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: whoever has more unread messages drinks 2."
+      },
+      {
+        "id": "base.033",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: no first names for the next 10 cards. Slip up and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "base.034",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} is the Cup Bearer. Anyone who puts their drink down without {p1}'s permission drinks 1.",
+        "expiresAfter": 8
+      },
+      {
+        "id": "base.035",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} can't say \"drink\" for 12 cards. Find another word. Slip up and drink 1.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "base.036",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: hold your drink in your other hand for 10 cards. Caught out, drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "base.037",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} picks a banned word. Anyone who says it in the next 8 cards drinks 1.",
+        "expiresAfter": 8
+      },
+      {
+        "id": "base.038",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: end every sentence with \"allegedly\" for 10 cards. Forget and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "base.039",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: no swearing for 6 cards. Every slip is a drink.",
+        "expiresAfter": 6
+      },
+      {
+        "id": "base.040",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} and {p2} are drinking buddies for 8 cards. When one drinks, both drink.",
+        "expiresAfter": 8
+      },
+      {
+        "id": "base.041",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: answer every question with a question for 10 cards. Slip up and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "base.042",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "{p1} is the Question Master. Anyone who answers a question from {p1} drinks 1.",
+        "expiresAfter": 8
+      },
+      {
+        "id": "base.043",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name 10 things you'd find in a kitchen. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "base.044",
+        "type": "timer",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: find something the same colour as your drink. Fail and drink 1.",
+        "duration": 20
+      },
+      {
+        "id": "base.045",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {p2}: agree on a band you both like. Fail and you both drink 2.",
+        "duration": 45
+      },
+      {
+        "id": "base.046",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: get {p2} to say \"banana\" without saying it yourself. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "base.047",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: tell a story about your week without saying \"and\". Slip up and drink 1.",
+        "duration": 60
+      },
+      {
+        "id": "base.048",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name 8 animals that live in the sea. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "base.049",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: list five words that rhyme with \"pint\". Fail and drink 2.",
+        "duration": 20
+      },
+      {
+        "id": "base.050",
+        "type": "timer",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: balance something on your head. Drop it and drink 1.",
+        "duration": 30
+      },
+      {
+        "id": "base.051",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name a football club for every letter from A to J. Fail and drink 2.",
+        "duration": 40
+      },
+      {
+        "id": "base.052",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: describe {p2}'s job without using any words from its title. {p3} has to guess it. Fail and drink 2.",
+        "duration": 30
+      }
+    ]
+  }
+]

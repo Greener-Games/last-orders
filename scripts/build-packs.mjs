@@ -1,0 +1,101 @@
+// Builds content/packs/*.md (Obsidian-friendly source) into src/content/packs.json.
+// Fails on any content-policy breach, so a bad pack can't reach the app.
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const srcDir = join(root, 'content/packs');
+const outFile = join(root, 'src/content/packs.json');
+
+const MIN_CARDS = 50;
+const MAX_DRINK = 3;
+const TYPES = ['prompt', 'target', 'duel', 'rule', 'timer', 'vote'];
+const PLACEHOLDERS = {
+  solo: ['p1', 'p2', 'p3', 'anyone'],
+  team: ['p1', 'p2', 'p3', 'anyone', 'teammate'],
+};
+const COLOURS = ['brass', 'sky', 'rose', 'mint', 'lilac', 'orange'];
+
+function parseFrontmatter(text, file) {
+  const match = text.match(/^---\n([\s\S]*?)\n---/);
+  if (!match) throw new Error(`${file}: missing frontmatter`);
+  const meta = {};
+  for (const line of match[1].split('\n')) {
+    const idx = line.indexOf(':');
+    if (idx === -1) continue;
+    const key = line.slice(0, idx).trim();
+    const raw = line.slice(idx + 1).trim();
+    if (raw === 'true' || raw === 'false') meta[key] = raw === 'true';
+    else if (/^\d+$/.test(raw)) meta[key] = Number(raw);
+    else meta[key] = raw;
+  }
+  return meta;
+}
+
+function parseCards(text) {
+  const cards = [];
+  for (const line of text.split('\n')) {
+    if (!/^\|\s*[a-z]+\.\d+\s*\|/.test(line)) continue;
+    const cells = line
+      .split('|')
+      .slice(1, -1)
+      .map((c) => c.trim());
+    const [id, type, intensity, minPlayers, drinkUnits, life, sec, ...rest] = cells;
+    const card = {
+      id,
+      type,
+      intensity: Number(intensity),
+      minPlayers: Number(minPlayers),
+      drinkUnits: Number(drinkUnits),
+      text: rest.join('|'),
+    };
+    if (life !== '-') card.expiresAfter = Number(life);
+    if (sec !== '-') card.duration = Number(sec);
+    cards.push(card);
+  }
+  return cards;
+}
+
+function validate(pack, file) {
+  const errors = [];
+  const ids = new Set();
+  if (!['solo', 'team'].includes(pack.mode)) errors.push(`mode must be solo or team`);
+  if (!COLOURS.includes(pack.colour)) errors.push(`colour must be one of ${COLOURS.join(', ')}`);
+  if (pack.cards.length < MIN_CARDS)
+    errors.push(`has ${pack.cards.length} cards, minimum is ${MIN_CARDS}`);
+  const allowed = PLACEHOLDERS[pack.mode] ?? [];
+  for (const c of pack.cards) {
+    const where = `${c.id}:`;
+    if (ids.has(c.id)) errors.push(`${where} duplicate id`);
+    ids.add(c.id);
+    if (!TYPES.includes(c.type)) errors.push(`${where} unknown type "${c.type}"`);
+    if (!(c.intensity >= 1 && c.intensity <= 4)) errors.push(`${where} intensity must be 1-4`);
+    if (!(c.minPlayers >= 2)) errors.push(`${where} minPlayers must be 2+`);
+    if (c.drinkUnits > MAX_DRINK) errors.push(`${where} drinkUnits above ${MAX_DRINK}`);
+    if (c.type === 'rule' && !c.expiresAfter) errors.push(`${where} rule needs a Life`);
+    if (c.type === 'timer' && !c.duration) errors.push(`${where} timer needs Sec`);
+    for (const [, name] of c.text.matchAll(/\{(\w+)\}/g)) {
+      if (!allowed.includes(name))
+        errors.push(`${where} {${name}} not allowed in ${pack.mode} packs`);
+    }
+    if (pack.mode === 'solo' && ['prompt', 'vote'].includes(c.type) && pack.price === 'free')
+      errors.push(`${where} starter pack can't contain group cards (prompt or vote)`);
+  }
+  if (errors.length) throw new Error(`${file}\n  - ${errors.join('\n  - ')}`);
+}
+
+const packs = readdirSync(srcDir)
+  .filter((f) => f.endsWith('.md'))
+  .sort()
+  .map((file) => {
+    const text = readFileSync(join(srcDir, file), 'utf8');
+    const pack = { ...parseFrontmatter(text, file), cards: parseCards(text) };
+    validate(pack, file);
+    return pack;
+  });
+
+writeFileSync(outFile, JSON.stringify(packs, null, 2) + '\n');
+console.info(
+  `Built ${packs.length} packs: ${packs.map((p) => `${p.name} (${p.cards.length})`).join(', ')}`,
+);

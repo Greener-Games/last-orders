@@ -1,0 +1,153 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+
+@plugin '@tailwindcss/forms';
+@plugin 'tailwindcss-animate';
+
+/*
+  Last Orders: "the snug at closing time".
+  Deep bottle-green room, brass fittings, and cards printed like beer mats:
+  flat bold colour, thick ink outline, hard offset shadow.
+*/
+@theme {
+  --color-snug: #0e3b31;
+  --color-snug-deep: #092a23;
+  --color-felt: #165041;
+  --color-felt-line: #23644f;
+  --color-brass: #f4b740;
+  --color-brass-deep: #d99a1e;
+  --color-paper: #fff3d6;
+  --color-paper-dim: #c9d8c8;
+  --color-ink: #13221d;
+
+  /* One colour per card type, so players read the card before the text. */
+  --color-type-target: #ff7aa2;
+  --color-type-duel: #5ec8f2;
+  --color-type-rule: #82e0a6;
+  --color-type-timer: #ffa24a;
+  --color-type-vote: #bda3ff;
+  --color-type-prompt: #f4b740;
+
+  /* Pack cover colours. */
+  --color-pack-brass: #f4b740;
+  --color-pack-sky: #5ec8f2;
+  --color-pack-rose: #ff7aa2;
+  --color-pack-mint: #82e0a6;
+  --color-pack-lilac: #bda3ff;
+  --color-pack-orange: #ffa24a;
+  --font-sans: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
+  --shadow-mat: 6px 6px 0 0 var(--color-ink);
+  --shadow-mat-sm: 3px 3px 0 0 var(--color-ink);
+  --radius-mat: 1.75rem;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-snug text-paper min-h-dvh antialiased;
+
+    /* Faint ring stains, the way an old pub table remembers every glass. */
+    background-image:
+      radial-gradient(
+        circle at 12% 18%,
+        transparent 54px,
+        rgb(255 243 214 / 4%) 55px,
+        transparent 60px
+      ),
+      radial-gradient(
+        circle at 88% 72%,
+        transparent 70px,
+        rgb(255 243 214 / 3.5%) 71px,
+        transparent 77px
+      ),
+      radial-gradient(
+        circle at 70% 8%,
+        transparent 38px,
+        rgb(244 183 64 / 5%) 39px,
+        transparent 43px
+      ),
+      radial-gradient(ellipse at 50% 120%, var(--color-felt) 0%, transparent 60%);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply leading-[1.05] font-extrabold tracking-tight;
+  }
+
+  :focus-visible {
+    @apply outline-brass outline-3 outline-offset-3;
+  }
+}
+
+@layer components {
+  .screen {
+    @apply mx-auto flex min-h-dvh w-full max-w-md flex-col px-4 pt-5 pb-6;
+  }
+
+  .muted {
+    @apply text-paper-dim;
+  }
+
+  /* Chunky buttons that press down when tapped, like a sticker being pushed flat. */
+  .btn {
+    @apply border-ink text-ink inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl border-3 px-6 text-lg font-bold transition-[transform,box-shadow] duration-100 select-none active:translate-x-[3px] active:translate-y-[3px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-45 disabled:active:translate-0;
+
+    box-shadow: var(--shadow-mat-sm);
+  }
+
+  .btn-brass {
+    @apply bg-brass hover:bg-[#ffc659];
+  }
+
+  .btn-paper {
+    @apply bg-paper hover:bg-white;
+  }
+
+  .btn-ghost {
+    @apply text-paper hover:bg-felt inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 font-semibold transition-colors;
+  }
+
+  .icon-btn {
+    @apply text-paper hover:bg-felt inline-flex size-11 items-center justify-center rounded-full transition-colors;
+  }
+
+  .mat {
+    @apply border-ink text-ink rounded-(--radius-mat) border-3;
+
+    box-shadow: var(--shadow-mat);
+  }
+
+  .panel {
+    @apply bg-felt border-felt-line rounded-2xl border-2;
+  }
+
+  .field {
+    @apply bg-snug-deep border-felt-line text-paper placeholder:text-paper-dim/60 focus:border-brass min-h-14 w-full rounded-2xl border-2 px-4 text-lg focus:ring-0;
+  }
+
+  .segmented {
+    @apply bg-snug-deep border-felt-line grid grid-flow-col gap-1 rounded-2xl border-2 p-1;
+  }
+
+  .segmented button {
+    @apply text-paper-dim min-h-11 rounded-xl font-semibold transition-colors;
+  }
+
+  .segmented button[aria-pressed='true'] {
+    @apply bg-brass text-ink;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
