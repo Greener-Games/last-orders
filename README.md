@@ -2,7 +2,9 @@
 
 A pass-the-phone party drinking game. Pick a standalone pack, add players, and deal cards. Runs fully locally: no backend, no payments. Unlocks and settings are saved in the browser's local storage.
 
-Built from the Vue 3 + Vite + Tailwind 4 template. Product spec: [`docs/PRD.md`](docs/PRD.md). Player rules: [`docs/RULES.md`](docs/RULES.md).
+Built from the Vue 3 + Vite + Tailwind 4 template. Live at https://last-orders-4ebt.netlify.app (Netlify builds every push to `main`; PRs get deploy previews).
+
+Product spec: [`docs/PRD.md`](docs/PRD.md). Player rules: [`docs/RULES.md`](docs/RULES.md).
 
 ## Run it
 

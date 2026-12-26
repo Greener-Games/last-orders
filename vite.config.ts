@@ -9,7 +9,7 @@ import deterministicPort from '@greener-games/vite-deterministic-port';
 import screenSize from '@greener-games/vite-screen-size';
 
 export default defineConfig({
-  // GitHub Pages serves from /<repo>/; Netlify and local dev serve from /.
+  // Served from / on Netlify and in dev. Set BASE_PATH to host under a sub-path.
   base: process.env.BASE_PATH ?? '/',
   plugins: [
     vue(),
