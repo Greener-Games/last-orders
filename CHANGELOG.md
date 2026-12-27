@@ -1,3 +1,9 @@
+# [1.2.0](https://github.com/Greener-Games/last-orders/compare/v1.1.0...v1.2.0) (2026-12-27)
+
+### Features
+
+- pub carousel, spacing pass and teased adult pub ([6c14334](https://github.com/Greener-Games/last-orders/commit/6c1433488d1d446a9bc9d0fe46c1fa5372c74d52))
+
 # [1.1.0](https://github.com/Greener-Games/last-orders/compare/v1.0.0...v1.1.0) (2026-12-27)
 
 ### Features
