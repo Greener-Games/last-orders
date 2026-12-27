@@ -1,3 +1,9 @@
+# [1.3.0](https://github.com/Greener-Games/last-orders/compare/v1.2.0...v1.3.0) (2026-12-27)
+
+### Features
+
+- add Pub Quiz, After Hours and Loose Lips packs ([22e53f4](https://github.com/Greener-Games/last-orders/commit/22e53f47146ffe8219d2568c2475a060b1079ade))
+
 # [1.2.0](https://github.com/Greener-Games/last-orders/compare/v1.1.0...v1.2.0) (2026-12-27)
 
 ### Features
