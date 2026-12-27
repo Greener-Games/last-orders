@@ -1,11 +1,15 @@
 <template>
   <main v-if="pack" class="screen">
-    <TopBar title="" back="/" />
+    <div class="flex h-11 items-center">
+      <RouterLink to="/" class="icon-btn -ms-2" aria-label="Back to pubs">
+        <ArrowLeft :size="24" aria-hidden="true" />
+      </RouterLink>
+    </div>
 
     <img
       :src="signUrl(pack.art)"
       :alt="`Pub sign of ${pack.pub}`"
-      class="-mt-8 block h-52 w-[156px] self-center rounded-md object-cover"
+      class="-mt-6 block h-44 w-[132px] self-center rounded-md object-cover"
     />
     <h1 class="gilt mt-2 text-center text-[2rem]">{{ pack.pub }}</h1>
 
@@ -77,8 +81,7 @@
   import { computed, onMounted } from 'vue';
   import { storeToRefs } from 'pinia';
   import { useRouter } from 'vue-router';
-  import { LockOpen, Play } from 'lucide-vue-next';
-  import TopBar from '@/components/TopBar.vue';
+  import { ArrowLeft, LockOpen, Play } from 'lucide-vue-next';
   import { CARD_TYPES, paintUrl, signUrl } from '@/components/cardTypes';
   import { packBlocker } from '@/engine/catalogue';
   import { resolveText } from '@/engine/deal';

@@ -3,6 +3,7 @@ import { computed, ref } from 'vue';
 import packData from '@/content/packs.json';
 import type { Pack } from '@/engine/types';
 import { visiblePacks as filterVisible } from '@/engine/catalogue';
+import { UPCOMING_PUBS } from '@/components/cardTypes';
 import { load, persist } from '@/utils/storage';
 import { useSettingsStore } from '@/stores/settings.store';
 
@@ -19,6 +20,8 @@ export const useContentStore = defineStore('content', () => {
   const visiblePacks = computed(() =>
     [...filterVisible(catalogue, adultEnabled.value)].sort((a, b) => order(a) - order(b)),
   );
+  /** Teased pubs, through the same adult filter as real packs. */
+  const visibleUpcoming = computed(() => filterVisible(UPCOMING_PUBS, adultEnabled.value));
   const hiddenOwnedCount = computed(
     () => catalogue.filter((p) => p.adult && !adultEnabled.value && isOwned(p.id)).length,
   );
@@ -39,5 +42,5 @@ export const useContentStore = defineStore('content', () => {
     return visiblePacks.value.find((p) => p.id === id);
   }
 
-  return { visiblePacks, hiddenOwnedCount, isOwned, unlock, getPack };
+  return { visiblePacks, visibleUpcoming, hiddenOwnedCount, isOwned, unlock, getPack };
 });

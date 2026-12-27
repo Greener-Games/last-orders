@@ -24,10 +24,12 @@ export interface UpcomingPub {
   pub: string;
   name: string;
   art: PubArt;
+  adult: boolean;
 }
 
 export const UPCOMING_PUBS: UpcomingPub[] = [
-  { pub: 'The Quizzing Owl', name: 'Pub Quiz', art: 'owl' },
+  { pub: 'The Quizzing Owl', name: 'Pub Quiz', art: 'owl', adult: false },
+  { pub: 'The Cheeky Monkey', name: 'After Hours · 18+ couples', art: 'monkey', adult: true },
 ];
 
 /** Short line under a pub's name: which pack it is and who it suits. */

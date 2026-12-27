@@ -1,6 +1,6 @@
 export type CardType = 'prompt' | 'target' | 'duel' | 'rule' | 'timer' | 'vote';
 export type PackMode = 'solo' | 'team';
-export type PubArt = 'badger' | 'rooster' | 'fox' | 'owl';
+export type PubArt = 'badger' | 'rooster' | 'fox' | 'owl' | 'monkey';
 
 export interface Card {
   id: string;

@@ -61,6 +61,11 @@ assert.deepEqual(a.history, b.history, 'seeded sessions must replay');
 const adult = { ...p, id: 'pack.test-adult', adult: true };
 assert.equal(visiblePacks([p, adult], false).length, 1);
 assert.equal(visiblePacks([p, adult], true).length, 2);
+assert.deepEqual(
+  visiblePacks([{ adult: false }, { adult: true }], false),
+  [{ adult: false }],
+  'teased adult pubs must stay hidden',
+);
 const team = packs.find((x) => x.mode === 'team')!;
 assert.ok(packBlocker(team, makePlayers(3)), 'odd players must block team packs');
 assert.equal(packBlocker(team, makePlayers(4)), null);

@@ -112,7 +112,7 @@
     flex-shrink: 0;
     width: 3.5rem;
     height: 2rem;
-    border: 3px solid var(--color-ink);
+    border: 2px solid var(--color-gilt-line);
     border-radius: 999px;
     background: var(--color-snug-deep);
     position: relative;

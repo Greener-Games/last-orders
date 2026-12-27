@@ -1,7 +1,7 @@
 import type { Pack, Player, Team } from './types.ts';
 
-/** The only filter for adult packs. Every screen reads through this, never p.adult directly. */
-export function visiblePacks(packs: Pack[], adultEnabled: boolean): Pack[] {
+/** The only filter for adult content (packs and teased pubs). Screens never check `adult` directly. */
+export function visiblePacks<T extends { adult: boolean }>(packs: T[], adultEnabled: boolean): T[] {
   return packs.filter((p) => !p.adult || adultEnabled);
 }
 

@@ -7,7 +7,7 @@
       </RouterLink>
     </div>
 
-    <h1 class="title gilt mt-1">Last Orders</h1>
+    <h1 class="title gilt">Last Orders</h1>
     <p class="text-paper-dim mt-2">Pick a pub. Pass the phone. Do the card.</p>
 
     <RouterLink
@@ -24,40 +24,70 @@
       <span class="sr-only">Carry on playing</span>
     </RouterLink>
 
-    <ul class="mt-5 grid grid-cols-2 gap-x-3 gap-y-4" aria-label="Pubs">
-      <li v-for="pub in pubs" :key="pub.key">
-        <component
-          :is="pub.to ? 'RouterLink' : 'div'"
-          :to="pub.to"
-          class="flex flex-col gap-1"
-          :aria-disabled="!pub.to || undefined"
+    <section class="-mx-4 my-auto py-4" aria-roledescription="carousel" aria-label="Pubs">
+      <ul
+        ref="track"
+        class="track flex gap-3 overflow-x-auto px-[9%] pb-1"
+        @scroll.passive="onScroll"
+      >
+        <li
+          v-for="(pub, i) in pubs"
+          :key="pub.key"
+          class="slide w-full shrink-0"
+          aria-roledescription="slide"
+          :aria-label="`${i + 1} of ${pubs.length}: ${pub.pub}`"
         >
-          <span class="relative block overflow-hidden rounded-md">
-            <img
-              :src="signUrl(pub.art)"
-              :alt="`Pub sign of ${pub.pub}`"
-              class="block aspect-[600/804] w-full object-cover"
-              :class="{ 'brightness-60 saturate-[.35]': !pub.to }"
-            />
-            <span
-              class="border-ink absolute end-2 top-2 rounded-full border-[1.5px] px-2.5 py-0.5 text-[11px] font-bold"
-              :class="pub.badge === 'Free' ? 'bg-gilt-light text-ink' : 'bg-ink text-paper'"
-            >
-              {{ pub.badge }}
+          <component
+            :is="pub.to ? 'RouterLink' : 'div'"
+            :to="pub.to"
+            class="block transition-[opacity,scale] duration-300"
+            :class="i === active ? 'opacity-100' : 'scale-95 opacity-60'"
+          >
+            <span class="relative block overflow-hidden rounded-md">
+              <img
+                :src="signUrl(pub.art)"
+                :alt="`Pub sign of ${pub.pub}`"
+                class="block aspect-[600/804] w-full object-cover"
+                :class="{ 'brightness-60 saturate-[.35]': !pub.to }"
+              />
+              <span
+                class="border-ink absolute end-3 top-3 rounded-full border-[1.5px] px-2.5 py-0.5 text-xs font-bold"
+                :class="pub.badge === 'Free' ? 'bg-gilt-light text-ink' : 'bg-ink text-paper'"
+              >
+                {{ pub.badge }}
+              </span>
             </span>
-          </span>
-          <span class="font-sign text-gilt-light text-[17px] leading-tight">{{ pub.pub }}</span>
-          <span class="text-paper-dim text-xs leading-snug">{{ pub.line }}</span>
-        </component>
-      </li>
-    </ul>
+            <span class="font-sign text-gilt-light mt-2 block text-center text-2xl leading-tight">
+              {{ pub.pub }}
+            </span>
+            <span class="text-paper-dim mt-0.5 block text-center text-sm">{{ pub.line }}</span>
+          </component>
+        </li>
+      </ul>
 
-    <p v-if="hiddenOwnedCount" class="muted mt-4 text-center text-sm">
+      <div class="mt-2 flex justify-center gap-1" role="group" aria-label="Choose a pub">
+        <button
+          v-for="(pub, i) in pubs"
+          :key="pub.key"
+          class="flex size-6 items-center justify-center"
+          :aria-label="`Show ${pub.pub}`"
+          :aria-current="i === active || undefined"
+          @click="goTo(i)"
+        >
+          <span
+            class="block h-2 rounded-full transition-all"
+            :class="i === active ? 'bg-gilt-light w-5' : 'bg-paper-dim/40 w-2'"
+          ></span>
+        </button>
+      </div>
+    </section>
+
+    <p v-if="hiddenOwnedCount" class="muted mt-3 text-center text-sm">
       {{ hiddenOwnedCount }} {{ hiddenOwnedCount === 1 ? 'pub' : 'pubs' }} hidden by content
       settings
     </p>
 
-    <RouterLink to="/players" class="panel mt-auto flex items-center gap-3 py-1.5 ps-3 pe-1">
+    <RouterLink to="/players" class="panel flex items-center gap-3 py-1.5 ps-3 pe-1">
       <span v-if="players.length" class="flex">
         <PlayerAvatar
           v-for="(p, i) in players.slice(0, 5)"
@@ -76,19 +106,23 @@
 </template>
 
 <script setup lang="ts">
-  import { computed } from 'vue';
+  import { computed, ref } from 'vue';
   import { storeToRefs } from 'pinia';
   import { Play, Settings2, Users } from 'lucide-vue-next';
   import PlayerAvatar from '@/components/PlayerAvatar.vue';
-  import { UPCOMING_PUBS, paintUrl, pubLine, signUrl } from '@/components/cardTypes';
+  import { paintUrl, pubLine, signUrl } from '@/components/cardTypes';
+  import { useCarousel } from '@/composables/useCarousel';
   import { useContentStore } from '@/stores/content.store';
   import { usePlayersStore } from '@/stores/players.store';
   import { useSessionStore } from '@/stores/session.store';
 
   const session = useSessionStore();
   const content = useContentStore();
-  const { visiblePacks, hiddenOwnedCount } = storeToRefs(content);
+  const { visiblePacks, visibleUpcoming, hiddenOwnedCount } = storeToRefs(content);
   const { players } = storeToRefs(usePlayersStore());
+
+  const track = ref<HTMLElement | null>(null);
+  const { active, onScroll, goTo } = useCarousel(track);
 
   const inProgress = computed(() => !!session.state && !session.finished);
 
@@ -101,7 +135,7 @@
       to: `/pub/${p.id}`,
       badge: p.price === 'free' ? 'Free' : content.isOwned(p.id) ? 'Open' : 'Locked',
     })),
-    ...UPCOMING_PUBS.map((u) => ({
+    ...visibleUpcoming.value.map((u) => ({
       key: u.pub,
       pub: u.pub,
       art: u.art,
@@ -123,8 +157,24 @@
 
 <style scoped>
   .title {
+    margin-top: 0.25rem;
     font-size: clamp(3rem, 14vw, 3.6rem);
     line-height: 0.95;
     text-shadow: 3px 3px 0 var(--color-ink);
+  }
+
+  /* Native scroll snapping: one sign centred, the next peeking in to invite a swipe. */
+  .track {
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 9%;
+    scrollbar-width: none;
+  }
+
+  .track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .slide {
+    scroll-snap-align: center;
   }
 </style>

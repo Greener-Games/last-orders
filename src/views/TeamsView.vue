@@ -29,7 +29,7 @@
 
     <div class="mt-auto pt-8">
       <button class="btn btn-gilt w-full" :disabled="!pack" @click="start">
-        <Play :size="22" aria-hidden="true" /> Start {{ pack?.name }}
+        <Play :size="22" aria-hidden="true" /> Play at {{ pack?.pub }}
       </button>
     </div>
   </main>

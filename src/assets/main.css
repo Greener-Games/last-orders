@@ -56,8 +56,12 @@
 }
 
 @layer components {
+  /* Every screen: 16px gutters, clear of the notch and the home bar. */
   .screen {
-    @apply mx-auto flex min-h-dvh w-full max-w-md flex-col px-4 pt-4 pb-6;
+    @apply mx-auto flex min-h-dvh w-full max-w-md flex-col px-4;
+
+    padding-top: max(1rem, env(safe-area-inset-top));
+    padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
   }
 
   .muted {
