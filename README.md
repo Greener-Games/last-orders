@@ -42,9 +42,10 @@ src/components/        GameCard, TimerRing, RuleTray, PackCover, ConfirmDialog, 
 ### Content rules (the build fails if any is broken)
 
 - At least 50 cards per pack.
-- Every pack is a pub: frontmatter needs `pub`, `art` (`badger`, `rooster`, `fox` or `owl`, matching `public/pubs/<art>-sign.webp` and `-paint.webp`), `landlord` and `landlordIntro`, plus at least 5 lines under `## Landlord lines`.
+- Every pack is a pub: frontmatter needs `pub`, `art` (`badger`, `rooster`, `fox`, `owl`, `monkey` or `magpie`, matching `public/pubs/<art>-sign.webp` and `-paint.webp`), `landlord` and `landlordIntro`, plus at least 5 lines under `## Landlord lines`.
 - `mode: solo` packs may use `{p1}` `{p2}` `{p3}` `{anyone}`. `mode: team` packs add `{teammate}`.
 - The free starter pack has no group cards (no `prompt` or `vote`).
+- Adult packs (`adult: true`) are text-only and suggestive, never explicit. Physical cards are offers the other person can decline at no cost, and group adult packs never ask players to touch each other.
 - At most 3 drinks per card. Every rule card needs a lifespan and every timer card a duration.
 
 ### Dealing rules

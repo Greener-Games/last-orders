@@ -27,13 +27,11 @@ export interface UpcomingPub {
   adult: boolean;
 }
 
-export const UPCOMING_PUBS: UpcomingPub[] = [
-  { pub: 'The Quizzing Owl', name: 'Pub Quiz', art: 'owl', adult: false },
-  { pub: 'The Cheeky Monkey', name: 'After Hours · 18+ couples', art: 'monkey', adult: true },
-];
+export const UPCOMING_PUBS: UpcomingPub[] = [];
 
 /** Short line under a pub's name: which pack it is and who it suits. */
-export const pubLine = (p: Pack) => `${p.name} · ${p.mode === 'team' ? 'for couples' : 'solo'}`;
+export const pubLine = (p: Pack) =>
+  `${p.name} · ${p.mode === 'team' ? 'for couples' : 'solo'}${p.adult ? ' · 18+' : ''}`;
 
 const AVATAR_BG = [
   'bg-type-target',

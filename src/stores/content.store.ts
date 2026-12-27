@@ -8,7 +8,8 @@ import { load, persist } from '@/utils/storage';
 import { useSettingsStore } from '@/stores/settings.store';
 
 const catalogue = packData as Pack[];
-const order = (p: Pack) => (p.price === 'free' ? 0 : 1);
+/** Free pub first, then paid pubs, with adult pubs at the end of the wall. */
+const order = (p: Pack) => (p.price === 'free' ? 0 : p.adult ? 2 : 1);
 
 export const useContentStore = defineStore('content', () => {
   const { adultEnabled } = storeToRefs(useSettingsStore());

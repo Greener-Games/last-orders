@@ -15,7 +15,7 @@ const PLACEHOLDERS = {
   solo: ['p1', 'p2', 'p3', 'anyone'],
   team: ['p1', 'p2', 'p3', 'anyone', 'teammate'],
 };
-const ARTS = ['badger', 'rooster', 'fox', 'owl', 'monkey'];
+const ARTS = ['badger', 'rooster', 'fox', 'owl', 'monkey', 'magpie'];
 const MIN_QUIPS = 5;
 
 function parseFrontmatter(text, file) {

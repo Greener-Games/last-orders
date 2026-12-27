@@ -1,5 +1,480 @@
 [
   {
+    "id": "pack.after-hours",
+    "name": "After Hours",
+    "tagline": "Saucy dares and honest answers for couples. 18+, every card skippable.",
+    "mode": "team",
+    "minPlayers": 2,
+    "intensity": 4,
+    "price": "standard",
+    "adult": true,
+    "prominentSkip": true,
+    "pub": "The Cheeky Monkey",
+    "art": "monkey",
+    "landlord": "Monty",
+    "landlordIntro": "Doors locked, lights low. What happens at the Monkey stays at the Monkey.",
+    "quips": [
+      "Well, well. Get a room. Actually, don’t. Not yet.",
+      "I didn’t see a thing.",
+      "Ooh, steady on.",
+      "Skip it if you fancy. No judgement here.",
+      "That’s the spirit.",
+      "Cheeky. I approve.",
+      "Keep the change, lovebirds.",
+      "Last orders? Not for you two."
+    ],
+    "cards": [
+      {
+        "id": "ah.001",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's {teammate}'s favourite thing to wear to bed? Wrong and you drink 2."
+      },
+      {
+        "id": "ah.002",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: where did you have your best kiss with {teammate}? If they disagree, you both drink 2."
+      },
+      {
+        "id": "ah.003",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name {teammate}'s celebrity crush. Wrong and you drink 2."
+      },
+      {
+        "id": "ah.004",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what outfit of yours does {teammate} like most? Ask them. Wrong and you drink 2."
+      },
+      {
+        "id": "ah.005",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's {teammate}'s favourite place to be kissed? Wrong and you drink 2. Right and they drink 2."
+      },
+      {
+        "id": "ah.006",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's the most romantic thing {teammate} has ever done for you? Can't pick one? Drink 2."
+      },
+      {
+        "id": "ah.007",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: describe your first kiss with {teammate}. They mark it out of ten. Under seven and you drink 2."
+      },
+      {
+        "id": "ah.008",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's the cheekiest text you've ever sent {teammate}? Read it out or drink 2."
+      },
+      {
+        "id": "ah.009",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: tell {teammate} what they were doing the last time you thought \"wow\"."
+      },
+      {
+        "id": "ah.010",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: tell {teammate} which part of them you'd write a poem about."
+      },
+      {
+        "id": "ah.011",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what does {teammate} do that drives you wild, in a good way? Can't say it out loud? Drink 2."
+      },
+      {
+        "id": "ah.012",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: describe your ideal date night with {teammate} in five words. They score it. Under seven and you drink 2."
+      },
+      {
+        "id": "ah.013",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: whisper to {teammate} one thing you'd like to happen later tonight. Nobody else hears it."
+      },
+      {
+        "id": "ah.014",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: whisper your best chat-up line to {teammate}. If it doesn't land, drink 2."
+      },
+      {
+        "id": "ah.015",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{teammate}: you choose. A kiss on the neck from {p1}, or {p1} drinks 2."
+      },
+      {
+        "id": "ah.016",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{teammate}: you choose. {p1} kisses you anywhere above the collar that you point to, or {p1} drinks 2."
+      },
+      {
+        "id": "ah.017",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: offer {teammate} a 30-second shoulder rub. Their call. If they'd rather not, nobody drinks."
+      },
+      {
+        "id": "ah.018",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: take off one accessory (watch, jewellery, socks, belt), or drink 2."
+      },
+      {
+        "id": "ah.019",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: give {teammate} your most smouldering look for five seconds. If they laugh, you drink 2."
+      },
+      {
+        "id": "ah.020",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: tell {teammate} the most attractive thing they've done this week. Blank? Drink 2."
+      },
+      {
+        "id": "ah.021",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: promise {teammate} a favour, to be redeemed in private later. They pick the favour."
+      },
+      {
+        "id": "ah.022",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's something you've always wanted to try together but never mentioned? Say it, or drink 2."
+      },
+      {
+        "id": "ah.023",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{teammate}: name one place {p1} may kiss you right now. {p1}: do it."
+      },
+      {
+        "id": "ah.024",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: describe {teammate} like a steamy novel would, in one sentence. Tame? Drink 2."
+      },
+      {
+        "id": "ah.025",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who's the better kisser? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "ah.026",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who flirted first? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "ah.027",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who's more likely to start something on a lazy Sunday? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "ah.028",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who's the bigger tease? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "ah.029",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: name your sexiest song, on three. Same answer and nobody drinks. Different and you both drink 2."
+      },
+      {
+        "id": "ah.030",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: name each other's best feature, on three. Whoever hesitates drinks 2."
+      },
+      {
+        "id": "ah.031",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: dream weekend away, on three. Different answers and you both drink 2."
+      },
+      {
+        "id": "ah.032",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: staring contest, noses an inch apart. First to laugh or kiss drinks 2."
+      },
+      {
+        "id": "ah.033",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: who's more likely to suggest an early night? Point on three. Disagree and you both drink 2."
+      },
+      {
+        "id": "ah.034",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: rate tonight's outfits out of ten, on three. Lower score drinks 2."
+      },
+      {
+        "id": "ah.035",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} and {teammate}: you must hold hands for 10 cards. Let go and the one who let go drinks 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "ah.036",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} must sit on {teammate}'s lap for 10 cards, if {teammate} agrees. Get up early and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "ah.037",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} may only call {teammate} \"gorgeous\" for 12 cards. Use their name and drink 1.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "ah.038",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} owes {teammate} a kiss every time {p1} drinks for 10 cards. {teammate} can wave any of them off.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "ah.039",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "For 12 cards, {teammate} can whisper \"now\" to {p1} once. {p1} must kiss them straight away or drink 1.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "ah.040",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: no touching at all for 8 cards. First to crack drinks 2.",
+        "expiresAfter": 8
+      },
+      {
+        "id": "ah.041",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} must agree with everything {teammate} says for 10 cards. Disagree and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "ah.042",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name five things you love about {teammate}'s body. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ah.043",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: list everything {teammate} wore on your first date. {teammate} judges. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ah.044",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: slow dance with {teammate} to a song you hum. Stop early and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ah.045",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} and {teammate}: one long kiss. Break first and you drink 2.",
+        "duration": 20
+      },
+      {
+        "id": "ah.046",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: give {teammate} your best striptease of one item: a jumper, a scarf or a sock. Fail to commit and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ah.047",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: plan your perfect night in with {teammate}, out loud and in detail. Run out before the timer and drink 2.",
+        "duration": 45
+      },
+      {
+        "id": "ah.048",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: compliment {teammate} without repeating yourself until the timer ends. Stall and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ah.049",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: whisper in {teammate}'s ear until they blush. No blush and you drink 1.",
+        "duration": 20
+      },
+      {
+        "id": "ah.050",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: hold eye contact with {teammate} while describing their best kiss. Laugh and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ah.051",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{teammate}: write one word on {p1}'s palm with your finger. {p1} guesses it. Wrong and {p1} owes you a kiss."
+      },
+      {
+        "id": "ah.052",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: what's one thing {teammate} does that you'd like more of? Be honest or drink 2."
+      },
+      {
+        "id": "ah.053",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: set a \"do not disturb\" time for later tonight with {teammate}. They can accept or counter-offer."
+      },
+      {
+        "id": "ah.054",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 2,
+        "drinkUnits": 0,
+        "text": "{p1}: give {teammate} a kiss that lasts as long as you can hold your breath, if they want one. If they'd rather not, nobody drinks."
+      }
+    ]
+  },
+  {
     "id": "pack.grudge-match",
     "name": "Grudge Match",
     "tagline": "Duels, rivalries and grudges that last all night.",
@@ -438,6 +913,474 @@
         "minPlayers": 4,
         "drinkUnits": 2,
         "text": "{p1}: raise your glass. {p2} and {p3} race to copy you. Last one drinks 2."
+      }
+    ]
+  },
+  {
+    "id": "pack.loose-lips",
+    "name": "Loose Lips",
+    "tagline": "Saucy confessions, wicked votes and flirty dares for a room of adults. 18+.",
+    "mode": "solo",
+    "minPlayers": 3,
+    "intensity": 4,
+    "price": "standard",
+    "adult": true,
+    "prominentSkip": true,
+    "pub": "The Saucy Magpie",
+    "art": "magpie",
+    "landlord": "Mags",
+    "landlordIntro": "Secrets are my favourite shiny thing. Spill one, love, and I’ll keep it safe. Probably.",
+    "quips": [
+      "Ooh, I’ll be telling the pigeons about that.",
+      "Shiny. Very shiny.",
+      "My lips are sealed. Mostly.",
+      "Skip it if you must, sweetheart. I’ll only wonder.",
+      "Scandalous. Go on.",
+      "One for sorrow, two for another round.",
+      "I’ve heard worse. Not much worse.",
+      "Drink up, darling. The night is young."
+    ],
+    "cards": [
+      {
+        "id": "ll.001",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever sent a flirty text to the wrong person. If you have, drink 1."
+      },
+      {
+        "id": "ll.002",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever been caught checking someone out. If you have, drink 1."
+      },
+      {
+        "id": "ll.003",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever lied about my age to impress someone. If you have, drink 1."
+      },
+      {
+        "id": "ll.004",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever slid into someone's DMs. If you have, drink 1."
+      },
+      {
+        "id": "ll.005",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever kissed someone I met that same night. If you have, drink 1."
+      },
+      {
+        "id": "ll.006",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever had a crush on a friend's sibling. If you have, drink 1."
+      },
+      {
+        "id": "ll.007",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever pretended to be someone else on a dating app. If you have, drink 1."
+      },
+      {
+        "id": "ll.008",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever done the walk of shame. If you have, drink 1."
+      },
+      {
+        "id": "ll.009",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever kissed two people in one night. If you have, drink 1."
+      },
+      {
+        "id": "ll.010",
+        "type": "prompt",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever had a crush on someone in this room. If you have, drink 1. Nobody has to say who."
+      },
+      {
+        "id": "ll.011",
+        "type": "prompt",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever skinny-dipped. If you have, drink 1."
+      },
+      {
+        "id": "ll.012",
+        "type": "prompt",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Never have I ever sent a photo I later regretted. If you have, drink 1."
+      },
+      {
+        "id": "ll.013",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Everyone with a dating app on their phone right now drinks 1."
+      },
+      {
+        "id": "ll.014",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Everyone who's been on a date this month drinks 1. Everyone who wishes they had drinks 1 too."
+      },
+      {
+        "id": "ll.015",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "Starting with {p1} and going left, name a sexy song. First to stall or repeat drinks 2."
+      },
+      {
+        "id": "ll.016",
+        "type": "prompt",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "Starting with {p1} and going left, give a terrible chat-up line. Whoever gets the loudest groan drinks 2."
+      },
+      {
+        "id": "ll.017",
+        "type": "vote",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who's the biggest flirt here? Winner drinks 2."
+      },
+      {
+        "id": "ll.018",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who's most likely to go home with someone tonight? Winner drinks 2."
+      },
+      {
+        "id": "ll.019",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who has the wildest search history? Winner drinks 2 or shows the last three searches."
+      },
+      {
+        "id": "ll.020",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd be best at a first date? Winner hands out 2 drinks."
+      },
+      {
+        "id": "ll.021",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who's most likely to have a secret admirer? Winner drinks 2."
+      },
+      {
+        "id": "ll.022",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd be first to get kicked out of a hot tub? Winner drinks 2."
+      },
+      {
+        "id": "ll.023",
+        "type": "vote",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who's got the most explicit message on their phone right now? Winner drinks 2. No need to prove it."
+      },
+      {
+        "id": "ll.024",
+        "type": "vote",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd win a strip poker game without losing a sock? Winner hands out 2 drinks."
+      },
+      {
+        "id": "ll.025",
+        "type": "vote",
+        "intensity": 4,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who has the best bedroom eyes? Winner drinks 2 and has to demonstrate."
+      },
+      {
+        "id": "ll.026",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: what's the worst date you've ever been on? Tell it, or drink 2."
+      },
+      {
+        "id": "ll.027",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: read out the last flirty message you sent. No names needed. Refuse and drink 2."
+      },
+      {
+        "id": "ll.028",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: what's your biggest turn-on that isn't a body part? Answer or drink 2."
+      },
+      {
+        "id": "ll.029",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: what's your biggest turn-off? Answer or drink 2."
+      },
+      {
+        "id": "ll.030",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: name a celebrity you'd leave this room for right now. {p2} rates your taste. Under five and you drink 2."
+      },
+      {
+        "id": "ll.031",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: tell {p2} which person here has the best smile. Pick yourself and drink 2."
+      },
+      {
+        "id": "ll.032",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: what's the most daring place you've ever kissed someone? Answer or drink 2."
+      },
+      {
+        "id": "ll.033",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: what's the cheesiest line that's actually worked on you? Answer or drink 2."
+      },
+      {
+        "id": "ll.034",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 3,
+        "text": "{p1}: what's your most embarrassing bedroom moment? Keep it clean-ish. Refuse and drink 3."
+      },
+      {
+        "id": "ll.035",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: describe your type. {p2} names the person in this room who fits it best. Disagree and you both drink 2."
+      },
+      {
+        "id": "ll.036",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: give {p2} your best chat-up line, from across the room. {p3} judges. Fail and drink 2."
+      },
+      {
+        "id": "ll.037",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: let {p2} read your last three emoji. Refuse and drink 2."
+      },
+      {
+        "id": "ll.038",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: take off one accessory (watch, jewellery, socks, belt), or drink 2."
+      },
+      {
+        "id": "ll.039",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 3,
+        "text": "{p1}: what's the boldest thing you've done to get someone's attention? Tell it, or drink 3."
+      },
+      {
+        "id": "ll.040",
+        "type": "target",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: confess one fantasy date you've never told anyone about. Keep it PG-13. Refuse and drink 2."
+      },
+      {
+        "id": "ll.041",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: best seductive walk across the room. {p3} picks the winner. Loser drinks 2."
+      },
+      {
+        "id": "ll.042",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: deliver a smouldering look to the room. Whoever makes more people laugh drinks 2."
+      },
+      {
+        "id": "ll.043",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: write a one-line dating profile for {p3}. {p3} picks the winner. Loser drinks 2."
+      },
+      {
+        "id": "ll.044",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: read a text message out in your sexiest voice. {p3} judges. Loser drinks 2."
+      },
+      {
+        "id": "ll.045",
+        "type": "duel",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: describe a cheese sandwich as seductively as possible. {p3} judges. Loser drinks 2."
+      },
+      {
+        "id": "ll.046",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "{p1} must wink every time they speak for 10 cards. Forget and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "ll.047",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "{p1} has to say \"if you know what I mean\" after every sentence for 10 cards. Forget and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "ll.048",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "{p1} is the Matchmaker for 12 cards. Whenever they point at two players, those two must compliment each other.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "ll.049",
+        "type": "rule",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Innuendo tax for 10 cards. Anyone who makes an accidental innuendo drinks 1. {p1} rules on it.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "ll.050",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: name ten euphemisms for kissing. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ll.051",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: sell yourself as a date to the room. Nobody says \"yes\" and you drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ll.052",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: perform your sexiest dance move, solo, until the timer ends. Stop early and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "ll.053",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: make {p2} blush using words only. No blush and you drink 2.",
+        "duration": 20
+      },
+      {
+        "id": "ll.054",
+        "type": "timer",
+        "intensity": 4,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1}: narrate {p2} ordering a drink like it's a romance novel. No laughs and you drink 2.",
+        "duration": 30
       }
     ]
   },
@@ -1342,6 +2285,504 @@
         "drinkUnits": 2,
         "text": "{p1}: describe {p2}'s job without using any words from its title. {p3} has to guess it. Fail and drink 2.",
         "duration": 30
+      }
+    ]
+  },
+  {
+    "id": "pack.pub-quiz",
+    "name": "Pub Quiz",
+    "tagline": "Questions, closest-wins and quick-fire lists. Phones face down.",
+    "mode": "solo",
+    "minPlayers": 2,
+    "intensity": 2,
+    "price": "standard",
+    "adult": false,
+    "prominentSkip": false,
+    "pub": "The Quizzing Owl",
+    "art": "owl",
+    "landlord": "Professor Hoots",
+    "landlordIntro": "Pens out, phones away. Every wrong answer costs you, and I’ve heard every excuse.",
+    "quips": [
+      "Pens down. Let’s see what you’ve got.",
+      "Hoo, hoo. I think not.",
+      "No conferring. I can see you.",
+      "Half a point, if I’m feeling generous.",
+      "Phones face down, please.",
+      "That’s going on the leaderboard.",
+      "I’ll accept that. Just.",
+      "Next round’s on the loser."
+    ],
+    "cards": [
+      {
+        "id": "quiz.001",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what's the capital of Australia? Wrong and {p1} drinks 2. (Canberra)"
+      },
+      {
+        "id": "quiz.002",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: which planet is called the Red Planet? Wrong and {p1} drinks 2. (Mars)"
+      },
+      {
+        "id": "quiz.003",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what's the largest ocean on Earth? Wrong and {p1} drinks 2. (The Pacific)"
+      },
+      {
+        "id": "quiz.004",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: who painted the Mona Lisa? Wrong and {p1} drinks 2. (Leonardo da Vinci)"
+      },
+      {
+        "id": "quiz.005",
+        "type": "target",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: which band released \"Wonderwall\"? Wrong and {p1} drinks 2. (Oasis)"
+      },
+      {
+        "id": "quiz.006",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what's the chemical symbol for gold? Wrong and {p1} drinks 2. (Au)"
+      },
+      {
+        "id": "quiz.007",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: in what year did the Titanic sink? Wrong and {p1} drinks 2. (1912)"
+      },
+      {
+        "id": "quiz.008",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what's the smallest country in the world? Wrong and {p1} drinks 2. (Vatican City)"
+      },
+      {
+        "id": "quiz.009",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: how many hearts does an octopus have? Wrong and {p1} drinks 2. (Three)"
+      },
+      {
+        "id": "quiz.010",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what's the longest river in the UK? Wrong and {p1} drinks 2. (The Severn)"
+      },
+      {
+        "id": "quiz.011",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what's the only mammal that can truly fly? Wrong and {p1} drinks 2. (The bat)"
+      },
+      {
+        "id": "quiz.012",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: how many pints are in a gallon? Wrong and {p1} drinks 2. (Eight)"
+      },
+      {
+        "id": "quiz.013",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: which country gave the USA the Statue of Liberty? Wrong and {p1} drinks 2. (France)"
+      },
+      {
+        "id": "quiz.014",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what's the capital of Canada? Wrong and {p1} drinks 2. (Ottawa)"
+      },
+      {
+        "id": "quiz.015",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: who wrote \"Pride and Prejudice\"? Wrong and {p1} drinks 2. (Jane Austen)"
+      },
+      {
+        "id": "quiz.016",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: how many bones are in the adult human body? Wrong and {p1} drinks 2. (206)"
+      },
+      {
+        "id": "quiz.017",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: which element has the symbol K? Wrong and {p1} drinks 2. (Potassium)"
+      },
+      {
+        "id": "quiz.018",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: which is further west, Bristol or Edinburgh? Wrong and {p1} drinks 2. (Edinburgh)"
+      },
+      {
+        "id": "quiz.019",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: what colour is a polar bear's skin? Wrong and {p1} drinks 2. (Black)"
+      },
+      {
+        "id": "quiz.020",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p2}: hide the screen and ask {p1}: how many minutes are in a day? Wrong and {p1} drinks 2. (1,440)"
+      },
+      {
+        "id": "quiz.021",
+        "type": "target",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 3,
+        "text": "{p2}: hide the screen and ask {p1}: how many time zones does Russia have? Wrong and {p1} drinks 3. (11)"
+      },
+      {
+        "id": "quiz.022",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: pick a category. {p2} asks you any question in it. Wrong and you drink 2. Right and {p2} drinks 2."
+      },
+      {
+        "id": "quiz.023",
+        "type": "target",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: ask {p2} a question you're sure they'll get wrong. If they get it right, you drink 2. If not, they do."
+      },
+      {
+        "id": "quiz.024",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name five actors who've played James Bond. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "quiz.025",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name eight countries in Africa. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "quiz.026",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name six Beatles songs. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "quiz.027",
+        "type": "timer",
+        "intensity": 1,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1}: name five breeds of dog. Fail and drink 1.",
+        "duration": 20
+      },
+      {
+        "id": "quiz.028",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name the planets in order from the Sun. One slip and you drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "quiz.029",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name ten Premier League clubs. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "quiz.030",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name all seven Harry Potter books. Fail and drink 2.",
+        "duration": 45
+      },
+      {
+        "id": "quiz.031",
+        "type": "timer",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name six cocktails. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "quiz.032",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: name five Shakespeare plays. Fail and drink 2.",
+        "duration": 30
+      },
+      {
+        "id": "quiz.033",
+        "type": "timer",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1}: spell \"necessary\" backwards. {p2} checks it. Fail and drink 2.",
+        "duration": 20
+      },
+      {
+        "id": "quiz.034",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming capital cities. First to stall or repeat drinks 2."
+      },
+      {
+        "id": "quiz.035",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming chemical elements. First to stall or repeat drinks 2."
+      },
+      {
+        "id": "quiz.036",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming Disney films. First to stall or repeat drinks 2."
+      },
+      {
+        "id": "quiz.037",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming Olympic sports. First to stall or repeat drinks 2."
+      },
+      {
+        "id": "quiz.038",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "{p1} vs {p2}: take turns naming words that rhyme with \"pint\". First to stall drinks 2."
+      },
+      {
+        "id": "quiz.039",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "Closest wins. {p1} and {p2}: how tall is the Eiffel Tower in metres? Further off drinks 2. (About 330)"
+      },
+      {
+        "id": "quiz.040",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "Closest wins. {p1} and {p2}: what year was the first Harry Potter book published? Further off drinks 2. (1997)"
+      },
+      {
+        "id": "quiz.041",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "Closest wins. {p1} and {p2}: how many countries are in the EU? Further off drinks 2. (27)"
+      },
+      {
+        "id": "quiz.042",
+        "type": "duel",
+        "intensity": 2,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "Closest wins. {p1} and {p2}: how many keys are on a standard piano? Further off drinks 2. (88)"
+      },
+      {
+        "id": "quiz.043",
+        "type": "duel",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 2,
+        "text": "Closest wins. {p1} and {p2}: how old was the oldest person ever recorded? Further off drinks 2. (122)"
+      },
+      {
+        "id": "quiz.044",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "{p1} is the Quizmaster for 10 cards. Whenever they shout \"Question!\", the last to raise a hand drinks 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "quiz.045",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 2,
+        "drinkUnits": 1,
+        "text": "{p1} must answer every question with a question for 10 cards. Slip up and drink 1.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "quiz.046",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "{p1} is the Know-it-all for 12 cards. Anyone can ask them a fact at any time. Can't answer? Drink 1.",
+        "expiresAfter": 12
+      },
+      {
+        "id": "quiz.047",
+        "type": "rule",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Nobody may say \"what\" for 8 cards. {p1} keeps score. Every slip costs 1.",
+        "expiresAfter": 8
+      },
+      {
+        "id": "quiz.048",
+        "type": "rule",
+        "intensity": 3,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "{p1} and {p2} are a quiz team for 10 cards. Whenever one of you gets a question wrong, you both drink.",
+        "expiresAfter": 10
+      },
+      {
+        "id": "quiz.049",
+        "type": "vote",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd be most useful on a pub quiz team? Winner hands out 2 drinks."
+      },
+      {
+        "id": "quiz.050",
+        "type": "vote",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd be first to sneak a look at their phone during a pub quiz? Winner drinks 2."
+      },
+      {
+        "id": "quiz.051",
+        "type": "vote",
+        "intensity": 2,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd confidently shout the wrong answer? Winner drinks 2."
+      },
+      {
+        "id": "quiz.052",
+        "type": "vote",
+        "intensity": 3,
+        "minPlayers": 4,
+        "drinkUnits": 2,
+        "text": "Vote: who'd win a round on 90s pop? Everyone who voted for someone else drinks 2."
+      },
+      {
+        "id": "quiz.053",
+        "type": "prompt",
+        "intensity": 1,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "On three, everyone shouts the year the Second World War ended. Anyone who doesn't say 1945 drinks 1."
+      },
+      {
+        "id": "quiz.054",
+        "type": "prompt",
+        "intensity": 1,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Everyone who's ever won a pub quiz drinks 1. Smug."
+      },
+      {
+        "id": "quiz.055",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "Starting with {p1} and going left, name US states. First to stall or repeat drinks 2."
+      },
+      {
+        "id": "quiz.056",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 2,
+        "text": "Fastest finger: first to name who wrote \"Nineteen Eighty-Four\" hands out 2 drinks. (George Orwell)"
+      },
+      {
+        "id": "quiz.057",
+        "type": "prompt",
+        "intensity": 2,
+        "minPlayers": 3,
+        "drinkUnits": 1,
+        "text": "Everyone: point at the person you'd trust with the sport round. Whoever gets the most fingers drinks 1."
       }
     ]
   }

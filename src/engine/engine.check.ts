@@ -51,7 +51,7 @@ for (const pack of packs) {
 }
 
 // Same seed, same session.
-const p = packs[0];
+const p = packs.find((x) => !x.adult && x.mode === 'solo')!;
 const cfg: SessionConfig = { pack: p, players: makePlayers(4), teams: [], length: 10 };
 const a = drawNext(cfg, drawNext(cfg, createSession(7)));
 const b = drawNext(cfg, drawNext(cfg, createSession(7)));

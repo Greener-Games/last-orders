@@ -164,12 +164,14 @@ Groups at a house party want instant, zero-setup entertainment. Existing options
 
 ### 6.5 Pack catalogue
 
-| Pack                    | Status            | Players | Intensity | Adult   | Notes                                                        |
-| ----------------------- | ----------------- | ------- | --------- | ------- | ------------------------------------------------------------ |
-| Opening Round (starter) | Drafted, 46 cards | 2+      | 1–3       | No      | Free, bundled, offline. **Needs +4**                         |
-| 01 — Grudge Match       | Drafted, 32 cards | 4+      | 3–4       | No      | **Needs +18.** Make some of them intensity-2 openers         |
-| 02 — Nightcap           | Drafted, 34 cards | 2+      | 3–4       | No      | Needs pairing + `{partner}` + `prominentSkip`. **Needs +16** |
-| 03 — Adult couples pack | Not started       | 2       | 4         | **Yes** | Requires §8 adult gating shipped first                       |
+| Pack                    | Status          | Players    | Intensity | Adult   | Notes                                                           |
+| ----------------------- | --------------- | ---------- | --------- | ------- | --------------------------------------------------------------- |
+| Opening Round (starter) | Built, 52 cards | 2+         | 1–3       | No      | Free. The Jolly Badger                                          |
+| 01 — Grudge Match       | Built, 50 cards | 4+         | 3–4       | No      | The Fighting Cocks                                              |
+| 02 — Nightcap           | Built, 50 cards | 2+ (pairs) | 2–4       | No      | Team pack. The Velvet Fox                                       |
+| 03 — Pub Quiz           | Built, 57 cards | 2+         | 1–3       | No      | Trivia, closest-wins, lists. The Quizzing Owl                   |
+| 04 — After Hours        | Built, 54 cards | 2+ (pairs) | 2–4       | **Yes** | Adult couples team pack. The Cheeky Monkey                      |
+| 05 — Loose Lips         | Built, 54 cards | 3+         | 2–4       | **Yes** | Adult group pack, no touching between players. The Saucy Magpie |
 
 ## 7. The Deal Engine
 
