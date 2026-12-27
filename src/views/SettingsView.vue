@@ -5,7 +5,7 @@
     <ul class="flex flex-col gap-3">
       <li>
         <label for="sober" class="panel flex cursor-pointer items-center gap-4 p-4">
-          <GlassWater :size="24" class="text-type-rule shrink-0" aria-hidden="true" />
+          <GlassWater :size="24" class="text-gilt-light shrink-0" aria-hidden="true" />
           <span class="flex-1">
             <span class="block text-lg font-bold">Sober mode</span>
             <span class="muted block text-sm">Every drink becomes a forfeit.</span>
@@ -16,7 +16,7 @@
 
       <li>
         <label for="adult" class="panel flex cursor-pointer items-center gap-4 p-4">
-          <Flame :size="24" class="text-type-target shrink-0" aria-hidden="true" />
+          <Flame :size="24" class="text-gilt-light shrink-0" aria-hidden="true" />
           <span class="flex-1">
             <span class="block text-lg font-bold">Show adult packs</span>
             <span class="muted block text-sm">Off by default. Only affects this device.</span>
@@ -37,7 +37,7 @@
     </p>
 
     <div class="mt-auto flex flex-col gap-2 pt-10">
-      <button class="btn-ghost text-type-target" @click="resetOpen = true">
+      <button class="btn-ghost text-alert" @click="resetOpen = true">
         <Trash2 :size="18" aria-hidden="true" /> Reset all prototype data
       </button>
       <p class="muted text-center text-xs">
@@ -133,7 +133,7 @@
   }
 
   .toggle:checked {
-    background: var(--color-brass);
+    background: var(--color-gilt);
   }
 
   .toggle:checked::after {

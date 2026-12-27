@@ -1,6 +1,6 @@
 <template>
   <span
-    class="border-ink text-ink inline-flex shrink-0 items-center justify-center rounded-full border-2 font-extrabold"
+    class="border-gilt text-paper inline-flex shrink-0 items-center justify-center rounded-full border-2 font-extrabold"
     :class="[avatarBg(player.id), size === 'lg' ? 'size-12 text-lg' : 'size-9 text-sm']"
     aria-hidden="true"
   >

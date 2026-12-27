@@ -8,7 +8,10 @@ intensity: 2
 price: free
 adult: false
 prominentSkip: false
-colour: brass
+pub: The Jolly Badger
+art: badger
+landlord: Brock
+landlordIntro: Pull up a stool. Easy dares, daft duels and nothing you’ll regret in the morning.
 ---
 
 # Opening Round
@@ -71,3 +74,14 @@ Columns: `Int` intensity 1–4 · `Min` minimum players · `Drink` sips (max 3) 
 | base.050 | timer  | 1   | 2   | 1     | -    | 30  | {p1}: balance something on your head. Drop it and drink 1.                                                   |
 | base.051 | timer  | 2   | 2   | 2     | -    | 40  | {p1}: name a football club for every letter from A to J. Fail and drink 2.                                   |
 | base.052 | timer  | 2   | 3   | 2     | -    | 30  | {p1}: describe {p2}'s job without using any words from its title. {p3} has to guess it. Fail and drink 2.    |
+
+## Landlord lines
+
+- Right, settle down. Your turn.
+- Pace yourselves. It’s a long night.
+- I’ve seen worse. Not much worse.
+- Mind the glasses.
+- Go on, it’s only a bit of fun.
+- Water’s free, you know.
+- Nobody leaves my pub thirsty.
+- That’s the spirit.

@@ -1,6 +1,6 @@
 <template>
   <main class="screen">
-    <TopBar title="Pair up" back="/packs">
+    <TopBar title="Pair up" :back="pack ? `/pub/${pack.id}` : '/'">
       <button class="btn-ghost" @click="shuffleTeams">
         <Shuffle :size="18" aria-hidden="true" /> Shuffle
       </button>
@@ -12,10 +12,10 @@
       <li v-for="(team, i) in teams" :key="i" class="panel p-3">
         <div class="flex items-center gap-2">
           <template v-for="(id, j) in team" :key="id">
-            <Heart v-if="j === 1" :size="20" class="text-type-target shrink-0" aria-hidden="true" />
+            <Heart v-if="j === 1" :size="20" class="text-gilt-light shrink-0" aria-hidden="true" />
             <button
               class="flex flex-1 items-center gap-2 rounded-xl border-2 p-2 text-start font-semibold transition-colors"
-              :class="picked === id ? 'border-brass bg-snug-deep' : 'border-transparent'"
+              :class="picked === id ? 'border-gilt bg-snug-deep' : 'border-transparent'"
               :aria-pressed="picked === id"
               @click="pick(id)"
             >
@@ -28,7 +28,7 @@
     </ul>
 
     <div class="mt-auto pt-8">
-      <button class="btn btn-brass w-full" :disabled="!pack" @click="start">
+      <button class="btn btn-gilt w-full" :disabled="!pack" @click="start">
         <Play :size="22" aria-hidden="true" /> Start {{ pack?.name }}
       </button>
     </div>
@@ -56,7 +56,7 @@
   const picked = ref<string | null>(null);
 
   onMounted(() => {
-    if (!pack.value) void router.replace('/packs');
+    if (!pack.value) void router.replace('/');
     playersStore.ensureTeams();
   });
 

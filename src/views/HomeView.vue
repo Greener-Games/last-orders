@@ -1,81 +1,130 @@
 <template>
   <main class="screen">
-    <div class="flex justify-end">
-      <RouterLink to="/settings" class="icon-btn" aria-label="Settings">
-        <Settings2 :size="24" aria-hidden="true" />
+    <div class="flex h-11 items-center justify-between">
+      <span class="muted text-sm font-semibold">{{ playerSummary }}</span>
+      <RouterLink to="/settings" class="icon-btn -me-2" aria-label="Settings">
+        <Settings2 :size="22" aria-hidden="true" />
       </RouterLink>
     </div>
 
-    <!-- The hero is the deck itself: a loose fan of beer-mat cards on the table. -->
-    <div class="relative mx-auto mt-4 mb-10 h-64 w-full max-w-xs" aria-hidden="true">
-      <div
-        v-for="(c, i) in fan"
-        :key="c.type"
-        class="mat fan-card absolute inset-x-10 top-4 flex h-56 flex-col p-4"
-        :class="c.bg"
-        :style="{ '--r': `${c.rot}deg`, '--x': `${c.x}px`, '--d': `${i * 70}ms` }"
-      >
-        <component :is="c.icon" :size="22" />
-        <span class="mt-auto text-lg leading-tight font-extrabold">{{ c.line }}</span>
-      </div>
-    </div>
+    <h1 class="title gilt mt-1">Last Orders</h1>
+    <p class="text-paper-dim mt-2">Pick a pub. Pass the phone. Do the card.</p>
 
-    <h1 class="title text-center">Last Orders</h1>
-    <p class="muted mt-3 text-center text-lg">Pass the phone. Do the card. Nobody gets left out.</p>
+    <RouterLink
+      v-if="inProgress && session.pack"
+      to="/play"
+      class="panel mt-4 flex items-center gap-3 p-2 pe-4"
+    >
+      <img :src="paintUrl(session.pack.art)" alt="" class="medallion size-11" />
+      <span class="flex-1">
+        <span class="block text-sm font-semibold">Game in progress</span>
+        <span class="font-sign text-gilt-light block">{{ session.pack.pub }}</span>
+      </span>
+      <Play :size="20" class="text-gilt-light" aria-hidden="true" />
+      <span class="sr-only">Carry on playing</span>
+    </RouterLink>
 
-    <div class="mt-auto flex flex-col gap-3 pt-10">
-      <button v-if="inProgress" class="btn btn-brass" @click="router.push('/play')">
-        <Play :size="22" aria-hidden="true" /> Carry on playing
-      </button>
-      <button
-        class="btn"
-        :class="inProgress ? 'btn-paper' : 'btn-brass'"
-        @click="router.push('/players')"
-      >
-        <Users :size="22" aria-hidden="true" /> {{ inProgress ? 'New game' : 'Start a game' }}
-      </button>
-      <button class="btn-ghost" @click="router.push('/packs')">Browse packs</button>
-    </div>
+    <ul class="mt-5 grid grid-cols-2 gap-x-3 gap-y-4" aria-label="Pubs">
+      <li v-for="pub in pubs" :key="pub.key">
+        <component
+          :is="pub.to ? 'RouterLink' : 'div'"
+          :to="pub.to"
+          class="flex flex-col gap-1"
+          :aria-disabled="!pub.to || undefined"
+        >
+          <span class="relative block overflow-hidden rounded-md">
+            <img
+              :src="signUrl(pub.art)"
+              :alt="`Pub sign of ${pub.pub}`"
+              class="block aspect-[600/804] w-full object-cover"
+              :class="{ 'brightness-60 saturate-[.35]': !pub.to }"
+            />
+            <span
+              class="border-ink absolute end-2 top-2 rounded-full border-[1.5px] px-2.5 py-0.5 text-[11px] font-bold"
+              :class="pub.badge === 'Free' ? 'bg-gilt-light text-ink' : 'bg-ink text-paper'"
+            >
+              {{ pub.badge }}
+            </span>
+          </span>
+          <span class="font-sign text-gilt-light text-[17px] leading-tight">{{ pub.pub }}</span>
+          <span class="text-paper-dim text-xs leading-snug">{{ pub.line }}</span>
+        </component>
+      </li>
+    </ul>
+
+    <p v-if="hiddenOwnedCount" class="muted mt-4 text-center text-sm">
+      {{ hiddenOwnedCount }} {{ hiddenOwnedCount === 1 ? 'pub' : 'pubs' }} hidden by content
+      settings
+    </p>
+
+    <RouterLink to="/players" class="panel mt-auto flex items-center gap-3 py-1.5 ps-3 pe-1">
+      <span v-if="players.length" class="flex">
+        <PlayerAvatar
+          v-for="(p, i) in players.slice(0, 5)"
+          :key="p.id"
+          :player="p"
+          :class="{ '-ms-2': i > 0 }"
+        />
+      </span>
+      <Users v-else :size="20" class="text-gilt-light" aria-hidden="true" />
+      <span class="flex-1 truncate text-sm font-semibold">{{ playerNames }}</span>
+      <span class="text-gilt-light flex min-h-11 items-center px-3 text-sm font-bold">
+        {{ players.length ? 'Edit' : 'Add' }}
+      </span>
+    </RouterLink>
   </main>
 </template>
 
 <script setup lang="ts">
   import { computed } from 'vue';
-  import { useRouter } from 'vue-router';
+  import { storeToRefs } from 'pinia';
   import { Play, Settings2, Users } from 'lucide-vue-next';
-  import { CARD_TYPES } from '@/components/cardTypes';
+  import PlayerAvatar from '@/components/PlayerAvatar.vue';
+  import { UPCOMING_PUBS, paintUrl, pubLine, signUrl } from '@/components/cardTypes';
+  import { useContentStore } from '@/stores/content.store';
+  import { usePlayersStore } from '@/stores/players.store';
   import { useSessionStore } from '@/stores/session.store';
 
-  const router = useRouter();
   const session = useSessionStore();
+  const content = useContentStore();
+  const { visiblePacks, hiddenOwnedCount } = storeToRefs(content);
+  const { players } = storeToRefs(usePlayersStore());
+
   const inProgress = computed(() => !!session.state && !session.finished);
 
-  const fan = [
-    { type: 'rule', rot: -14, x: -46, line: 'No first names for 10 cards.' },
-    { type: 'duel', rot: 9, x: 44, line: 'Sam vs Jo: thumb war.' },
-    { type: 'target', rot: -2, x: 0, line: 'Tom, show us your last photo.' },
-  ].map((c) => ({ ...c, ...CARD_TYPES[c.type as keyof typeof CARD_TYPES] }));
+  const pubs = computed(() => [
+    ...visiblePacks.value.map((p) => ({
+      key: p.id,
+      pub: p.pub,
+      art: p.art,
+      line: pubLine(p),
+      to: `/pub/${p.id}`,
+      badge: p.price === 'free' ? 'Free' : content.isOwned(p.id) ? 'Open' : 'Locked',
+    })),
+    ...UPCOMING_PUBS.map((u) => ({
+      key: u.pub,
+      pub: u.pub,
+      art: u.art,
+      line: `${u.name} · coming soon`,
+      to: undefined,
+      badge: 'Soon',
+    })),
+  ]);
+
+  const playerSummary = computed(() =>
+    players.value.length ? `Tonight · ${players.value.length} players` : 'Tonight',
+  );
+  const playerNames = computed(() => {
+    const names = players.value.map((p) => p.name);
+    if (!names.length) return 'Who’s playing?';
+    return names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : names[0];
+  });
 </script>
 
 <style scoped>
   .title {
-    font-size: clamp(3.5rem, 17vw, 5.25rem);
-    line-height: 0.9;
-    letter-spacing: -0.04em;
-    color: var(--color-brass);
-    text-shadow: 4px 4px 0 var(--color-ink);
-  }
-
-  .fan-card {
-    transform: translateX(var(--x)) rotate(var(--r));
-    animation: deal 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
-    animation-delay: var(--d);
-  }
-
-  @keyframes deal {
-    from {
-      opacity: 0;
-      transform: translate(0, 60px) rotate(0deg);
-    }
+    font-size: clamp(3rem, 14vw, 3.6rem);
+    line-height: 0.95;
+    text-shadow: 3px 3px 0 var(--color-ink);
   }
 </style>

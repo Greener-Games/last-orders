@@ -32,13 +32,13 @@
     </div>
     <button
       v-if="!running && remaining === seconds"
-      class="btn bg-paper flex-1"
+      class="btn btn-outline flex-1"
       @click.stop="start"
     >
       <Play :size="20" aria-hidden="true" /> Start {{ seconds }}s
     </button>
     <p v-else-if="remaining === 0" class="text-xl font-extrabold">Time's up!</p>
-    <button v-else class="btn bg-paper flex-1" @click.stop="stop">Done early</button>
+    <button v-else class="btn btn-outline flex-1" @click.stop="stop">Done early</button>
   </div>
 </template>
 

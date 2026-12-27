@@ -8,7 +8,10 @@ intensity: 3
 price: standard
 adult: false
 prominentSkip: false
-colour: sky
+pub: The Fighting Cocks
+art: rooster
+landlord: Rocco
+landlordIntro: Duels, grudges and rivals that come back to bite. Loser buys. Loser always buys.
 ---
 
 # Grudge Match
@@ -67,3 +70,14 @@ Competitive **solo** pack for 4+ players. Introduces **Rivals**, a pairing that 
 | grudge.048 | target | 3   | 4   | 2     | -    | -   | {p1}: call {p2} out for anything they've done this game. {p3} decides if it sticks. Loser drinks 2.           |
 | grudge.049 | target | 3   | 4   | 1     | -    | -   | {p1}: if you've won something tonight, hand out 2 drinks. If not, drink 1 and pick a rival.                   |
 | grudge.050 | target | 3   | 4   | 2     | -    | -   | {p1}: raise your glass. {p2} and {p3} race to copy you. Last one drinks 2.                                    |
+
+## Landlord lines
+
+- Loser buys. Loser always buys.
+- Thumbs out. No mercy.
+- Grudges last longer than hangovers.
+- Winners drink too. They just smile more.
+- I didn’t see that. Do it again.
+- No crying at my bar.
+- Settle it like adults. Or don’t.
+- Rematch? Later. Drink first.

@@ -15,7 +15,8 @@ const PLACEHOLDERS = {
   solo: ['p1', 'p2', 'p3', 'anyone'],
   team: ['p1', 'p2', 'p3', 'anyone', 'teammate'],
 };
-const COLOURS = ['brass', 'sky', 'rose', 'mint', 'lilac', 'orange'];
+const ARTS = ['badger', 'rooster', 'fox', 'owl'];
+const MIN_QUIPS = 5;
 
 function parseFrontmatter(text, file) {
   const match = text.match(/^---\n([\s\S]*?)\n---/);
@@ -57,11 +58,23 @@ function parseCards(text) {
   return cards;
 }
 
+function parseQuips(text) {
+  const section = text.split(/^## Landlord lines\s*$/m)[1] ?? '';
+  return section
+    .split('\n')
+    .filter((l) => l.startsWith('- '))
+    .map((l) => l.slice(2).trim());
+}
+
 function validate(pack, file) {
   const errors = [];
   const ids = new Set();
   if (!['solo', 'team'].includes(pack.mode)) errors.push(`mode must be solo or team`);
-  if (!COLOURS.includes(pack.colour)) errors.push(`colour must be one of ${COLOURS.join(', ')}`);
+  if (!ARTS.includes(pack.art)) errors.push(`art must be one of ${ARTS.join(', ')}`);
+  for (const key of ['pub', 'landlord', 'landlordIntro'])
+    if (!pack[key]) errors.push(`missing ${key} in frontmatter`);
+  if (pack.quips.length < MIN_QUIPS)
+    errors.push(`needs at least ${MIN_QUIPS} landlord lines, has ${pack.quips.length}`);
   if (pack.cards.length < MIN_CARDS)
     errors.push(`has ${pack.cards.length} cards, minimum is ${MIN_CARDS}`);
   const allowed = PLACEHOLDERS[pack.mode] ?? [];
@@ -90,7 +103,11 @@ const packs = readdirSync(srcDir)
   .sort()
   .map((file) => {
     const text = readFileSync(join(srcDir, file), 'utf8');
-    const pack = { ...parseFrontmatter(text, file), cards: parseCards(text) };
+    const pack = {
+      ...parseFrontmatter(text, file),
+      quips: parseQuips(text),
+      cards: parseCards(text),
+    };
     validate(pack, file);
     return pack;
   });

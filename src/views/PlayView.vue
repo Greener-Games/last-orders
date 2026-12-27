@@ -1,23 +1,26 @@
 <template>
   <main v-if="state && config && state.current" class="screen">
-    <header class="mb-4 flex items-center gap-3">
+    <header class="mb-3 flex items-center gap-2.5">
       <RouterLink to="/" class="icon-btn -ms-2" aria-label="Pause and go home">
         <X :size="24" aria-hidden="true" />
       </RouterLink>
-      <div class="flex-1">
-        <div class="flex justify-between text-sm font-semibold">
-          <span>{{ config.pack.name }}</span>
-          <span class="muted tabular-nums">{{ state.dealt }} / {{ config.length }}</span>
+      <img :src="paintUrl(config.pack.art)" alt="" class="medallion size-10" />
+      <div class="min-w-0 flex-1">
+        <div class="flex items-baseline justify-between gap-2">
+          <span class="font-sign text-gilt-light truncate">{{ config.pack.pub }}</span>
+          <span class="muted text-sm font-semibold tabular-nums"
+            >{{ state.dealt }} / {{ config.length }}</span
+          >
         </div>
         <div
-          class="bg-snug-deep mt-1 h-2.5 overflow-hidden rounded-full"
+          class="bg-snug-deep mt-1.5 h-1.5 overflow-hidden rounded-full"
           role="progressbar"
           :aria-valuenow="state.dealt"
           :aria-valuemax="config.length"
           aria-label="Cards played"
         >
           <div
-            class="bg-brass h-full rounded-full transition-[width] duration-300"
+            class="bg-gilt h-full rounded-full transition-[width] duration-300"
             :style="{ width: `${(state.dealt / config.length) * 100}%` }"
           />
         </div>
@@ -27,11 +30,6 @@
     <RuleTray :rules="activeRules" :sober="soberMode" />
 
     <div class="relative flex flex-1 flex-col" @pointerdown="onDown" @pointerup="onUp">
-      <!-- Deck edge behind the live card, so it reads as a stack you're working through. -->
-      <div
-        class="mat bg-felt-line absolute inset-x-3 top-3 bottom-0 rotate-2 opacity-60"
-        aria-hidden="true"
-      />
       <Transition :name="lastAction" mode="out-in">
         <button
           :key="state.history.length"
@@ -42,6 +40,7 @@
           <GameCard
             :dealt="state.current"
             :players="config.players"
+            :pack="config.pack"
             :sober="soberMode"
             :dealt-key="state.history.length"
           />
@@ -60,11 +59,11 @@
     </p>
 
     <div class="mt-3 grid grid-cols-2 gap-3">
-      <button class="btn bg-paper" @click="doSkip">
+      <button class="btn btn-outline" @click="doSkip">
         <SkipForward :size="20" aria-hidden="true" />
         Skip
       </button>
-      <button class="btn btn-brass" @click="advance">
+      <button class="btn btn-gilt" @click="advance">
         {{ finished ? 'Finish' : 'Next card' }}
       </button>
     </div>
@@ -77,6 +76,7 @@
   import { useRouter } from 'vue-router';
   import { SkipForward, X } from 'lucide-vue-next';
   import GameCard from '@/components/GameCard.vue';
+  import { paintUrl } from '@/components/cardTypes';
   import RuleTray from '@/components/RuleTray.vue';
   import { useSessionStore } from '@/stores/session.store';
   import { useSettingsStore } from '@/stores/settings.store';
@@ -94,7 +94,7 @@
   );
 
   onMounted(() => {
-    if (!state.value || !config.value) void router.replace('/packs');
+    if (!state.value || !config.value) void router.replace('/');
   });
 
   function advance() {

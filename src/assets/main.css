@@ -1,44 +1,38 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource/alfa-slab-one';
 
 @plugin '@tailwindcss/forms';
 @plugin 'tailwindcss-animate';
 
 /*
-  Last Orders: "the snug at closing time".
-  Deep bottle-green room, brass fittings, and cards printed like beer mats:
-  flat bold colour, thick ink outline, hard offset shadow.
+  Last Orders: every pack is a pub.
+  Bottle-green walls matched to the painted signs, gilt lettering, and cards
+  painted like the name board under a pub sign: heritage sign-paint colours,
+  a gold pinstripe and cream lettering.
 */
 @theme {
-  --color-snug: #0e3b31;
-  --color-snug-deep: #092a23;
+  --color-snug: #12352f;
+  --color-snug-deep: #0a2c25;
   --color-felt: #165041;
-  --color-felt-line: #23644f;
-  --color-brass: #f4b740;
-  --color-brass-deep: #d99a1e;
-  --color-paper: #fff3d6;
-  --color-paper-dim: #c9d8c8;
+  --color-gilt: #d9a441;
+  --color-gilt-light: #f0c15a;
+  --color-gilt-line: rgb(217 164 65 / 50%);
+  --color-paper: #f3e6c8;
+  --color-paper-dim: #b9cbb8;
   --color-ink: #13221d;
+  --color-wood: #3a2618;
+  --color-alert: #f0907f;
 
-  /* One colour per card type, so players read the card before the text. */
-  --color-type-target: #ff7aa2;
-  --color-type-duel: #5ec8f2;
-  --color-type-rule: #82e0a6;
-  --color-type-timer: #ffa24a;
-  --color-type-vote: #bda3ff;
-  --color-type-prompt: #f4b740;
-
-  /* Pack cover colours. */
-  --color-pack-brass: #f4b740;
-  --color-pack-sky: #5ec8f2;
-  --color-pack-rose: #ff7aa2;
-  --color-pack-mint: #82e0a6;
-  --color-pack-lilac: #bda3ff;
-  --color-pack-orange: #ffa24a;
+  /* One heritage sign-paint shade per card type. */
+  --color-type-target: #6e2430;
+  --color-type-duel: #1f3a5a;
+  --color-type-rule: #7a5a17;
+  --color-type-timer: #8a3f18;
+  --color-type-vote: #4a2a4f;
+  --color-type-prompt: #2f4a3a;
   --font-sans: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, sans-serif;
-  --shadow-mat: 6px 6px 0 0 var(--color-ink);
-  --shadow-mat-sm: 3px 3px 0 0 var(--color-ink);
-  --radius-mat: 1.75rem;
+  --font-sign: 'Alfa Slab One', rockwell, georgia, serif;
 }
 
 @layer base {
@@ -48,64 +42,47 @@
 
   body {
     @apply bg-snug text-paper min-h-dvh antialiased;
-
-    /* Faint ring stains, the way an old pub table remembers every glass. */
-    background-image:
-      radial-gradient(
-        circle at 12% 18%,
-        transparent 54px,
-        rgb(255 243 214 / 4%) 55px,
-        transparent 60px
-      ),
-      radial-gradient(
-        circle at 88% 72%,
-        transparent 70px,
-        rgb(255 243 214 / 3.5%) 71px,
-        transparent 77px
-      ),
-      radial-gradient(
-        circle at 70% 8%,
-        transparent 38px,
-        rgb(244 183 64 / 5%) 39px,
-        transparent 43px
-      ),
-      radial-gradient(ellipse at 50% 120%, var(--color-felt) 0%, transparent 60%);
-    background-attachment: fixed;
   }
 
   h1,
   h2,
   h3 {
-    @apply leading-[1.05] font-extrabold tracking-tight;
+    @apply font-sign leading-[1.05] font-normal;
   }
 
   :focus-visible {
-    @apply outline-brass outline-3 outline-offset-3;
+    @apply outline-gilt-light outline-3 outline-offset-3;
   }
 }
 
 @layer components {
   .screen {
-    @apply mx-auto flex min-h-dvh w-full max-w-md flex-col px-4 pt-5 pb-6;
+    @apply mx-auto flex min-h-dvh w-full max-w-md flex-col px-4 pt-4 pb-6;
   }
 
   .muted {
     @apply text-paper-dim;
   }
 
-  /* Chunky buttons that press down when tapped, like a sticker being pushed flat. */
+  /* Gilt lettering for pub names and headings. */
+  .gilt {
+    @apply font-sign text-gilt-light;
+
+    text-shadow: 2px 2px 0 var(--color-ink);
+  }
+
   .btn {
-    @apply border-ink text-ink inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl border-3 px-6 text-lg font-bold transition-[transform,box-shadow] duration-100 select-none active:translate-x-[3px] active:translate-y-[3px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-45 disabled:active:translate-0;
-
-    box-shadow: var(--shadow-mat-sm);
+    @apply inline-flex min-h-14 items-center justify-center gap-2 rounded-[10px] border-2 px-6 text-lg font-bold transition-[transform,filter] duration-100 select-none active:translate-y-px disabled:cursor-not-allowed disabled:opacity-45;
   }
 
-  .btn-brass {
-    @apply bg-brass hover:bg-[#ffc659];
+  .btn-gilt {
+    @apply bg-gilt text-ink border-gilt-light hover:brightness-110;
+
+    box-shadow: inset 0 -3px 0 rgb(0 0 0 / 20%);
   }
 
-  .btn-paper {
-    @apply bg-paper hover:bg-white;
+  .btn-outline {
+    @apply text-gilt-light border-gilt hover:bg-gilt/10 bg-transparent;
   }
 
   .btn-ghost {
@@ -116,30 +93,53 @@
     @apply text-paper hover:bg-felt inline-flex size-11 items-center justify-center rounded-full transition-colors;
   }
 
-  .mat {
-    @apply border-ink text-ink rounded-(--radius-mat) border-3;
+  /* A painted board: cards, rules and the leaderboard. */
+  .board {
+    @apply border-gilt text-paper rounded-[10px] border-2;
 
-    box-shadow: var(--shadow-mat);
+    box-shadow:
+      inset 0 0 50px rgb(0 0 0 / 45%),
+      0 10px 24px rgb(0 0 0 / 45%);
+  }
+
+  .board-inner {
+    @apply border-gilt-line rounded-md border;
+  }
+
+  .board-sm {
+    @apply border-gilt text-paper rounded-md border-[1.5px];
+
+    box-shadow: inset 0 0 18px rgb(0 0 0 / 35%);
   }
 
   .panel {
-    @apply bg-felt border-felt-line rounded-2xl border-2;
+    @apply bg-snug-deep border-gilt-line rounded-[10px] border-[1.5px];
+  }
+
+  .chip {
+    @apply border-gilt text-gilt-light rounded-full border-[1.5px] px-2.5 py-1 text-xs font-bold;
   }
 
   .field {
-    @apply bg-snug-deep border-felt-line text-paper placeholder:text-paper-dim/60 focus:border-brass min-h-14 w-full rounded-2xl border-2 px-4 text-lg focus:ring-0;
+    @apply bg-snug-deep text-paper placeholder:text-paper-dim/60 focus:border-gilt border-gilt-line min-h-14 w-full rounded-[10px] border-2 px-4 text-lg focus:ring-0;
   }
 
   .segmented {
-    @apply bg-snug-deep border-felt-line grid grid-flow-col gap-1 rounded-2xl border-2 p-1;
+    @apply bg-snug-deep border-gilt-line grid grid-flow-col gap-1 rounded-[10px] border-[1.5px] p-1;
   }
 
   .segmented button {
-    @apply text-paper-dim min-h-11 rounded-xl font-semibold transition-colors;
+    @apply text-paper-dim min-h-11 rounded-md font-semibold transition-colors;
   }
 
   .segmented button[aria-pressed='true'] {
-    @apply bg-brass text-ink;
+    @apply bg-gilt text-ink;
+  }
+
+  .medallion {
+    @apply border-gilt shrink-0 rounded-full border-2 object-cover;
+
+    object-position: 50% 20%;
   }
 }
 

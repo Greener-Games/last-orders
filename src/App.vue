@@ -12,18 +12,16 @@
     aria-modal="true"
     aria-labelledby="age-title"
   >
-    <div class="mat bg-paper w-full max-w-sm p-6 text-center">
+    <div class="board bg-type-target w-full max-w-sm p-6 text-center">
       <Beer :size="44" class="mx-auto mb-3" aria-hidden="true" />
-      <h2 id="age-title" class="mb-3 text-3xl">Are you 18 or over?</h2>
+      <h2 id="age-title" class="gilt mb-3 text-3xl">Are you 18 or over?</h2>
       <p class="mb-6 leading-relaxed">
         Last Orders is a drinking game for adults. Every card can be skipped, and sober mode swaps
         drinks for forfeits.
       </p>
       <div class="flex flex-col gap-3">
-        <button class="btn btn-brass" @click="ageConfirmed = true">I'm 18 or over</button>
-        <a class="btn-ghost text-ink hover:bg-ink/10" href="https://www.drinkaware.co.uk"
-          >I'm not</a
-        >
+        <button class="btn btn-gilt" @click="ageConfirmed = true">I'm 18 or over</button>
+        <a class="btn btn-outline" href="https://www.drinkaware.co.uk">I'm not</a>
       </div>
     </div>
   </div>

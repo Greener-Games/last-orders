@@ -1,6 +1,6 @@
 export type CardType = 'prompt' | 'target' | 'duel' | 'rule' | 'timer' | 'vote';
 export type PackMode = 'solo' | 'team';
-export type PackColour = 'brass' | 'sky' | 'rose' | 'mint' | 'lilac' | 'orange';
+export type PubArt = 'badger' | 'rooster' | 'fox' | 'owl';
 
 export interface Card {
   id: string;
@@ -23,7 +23,13 @@ export interface Pack {
   price: 'free' | 'standard';
   adult: boolean;
   prominentSkip: boolean;
-  colour: PackColour;
+  /** The pub this pack is themed as, e.g. The Fighting Cocks. */
+  pub: string;
+  art: PubArt;
+  landlord: string;
+  landlordIntro: string;
+  /** One-liners the landlord drops on some cards. */
+  quips: string[];
   cards: Card[];
 }
 

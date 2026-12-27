@@ -4,7 +4,8 @@ import { createRouter, createWebHistory } from 'vue-router';
 const routes: RouteRecordRaw[] = [
   { path: '/', name: 'home', component: () => import('@/views/HomeView.vue') },
   { path: '/players', name: 'players', component: () => import('@/views/PlayersView.vue') },
-  { path: '/packs', name: 'packs', component: () => import('@/views/PacksView.vue') },
+  { path: '/pub/:id', name: 'pub', component: () => import('@/views/PubView.vue'), props: true },
+  { path: '/packs', redirect: '/' },
   { path: '/teams', name: 'teams', component: () => import('@/views/TeamsView.vue') },
   { path: '/play', name: 'play', component: () => import('@/views/PlayView.vue') },
   { path: '/summary', name: 'summary', component: () => import('@/views/SummaryView.vue') },

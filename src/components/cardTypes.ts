@@ -1,6 +1,6 @@
 import type { Component } from 'vue';
 import { Megaphone, Scroll, Swords, Target, Timer, Vote } from 'lucide-vue-next';
-import type { CardType, PackColour } from '@/engine/types';
+import type { CardType, Pack, PubArt } from '@/engine/types';
 
 export const CARD_TYPES: Record<CardType, { label: string; icon: Component; bg: string }> = {
   target: { label: 'Your go', icon: Target, bg: 'bg-type-target' },
@@ -11,14 +11,27 @@ export const CARD_TYPES: Record<CardType, { label: string; icon: Component; bg: 
   prompt: { label: 'Everyone', icon: Megaphone, bg: 'bg-type-prompt' },
 };
 
-export const PACK_BG: Record<PackColour, string> = {
-  brass: 'bg-pack-brass',
-  sky: 'bg-pack-sky',
-  rose: 'bg-pack-rose',
-  mint: 'bg-pack-mint',
-  lilac: 'bg-pack-lilac',
-  orange: 'bg-pack-orange',
-};
+const base = import.meta.env.BASE_URL;
+
+/** The full hanging sign, used as the pack cover. */
+export const signUrl = (art: PubArt) => `${base}pubs/${art}-sign.webp`;
+
+/** The painted panel alone, used for landlord portraits and medallions. */
+export const paintUrl = (art: PubArt) => `${base}pubs/${art}-paint.webp`;
+
+/** A pub that's announced but not playable yet. */
+export interface UpcomingPub {
+  pub: string;
+  name: string;
+  art: PubArt;
+}
+
+export const UPCOMING_PUBS: UpcomingPub[] = [
+  { pub: 'The Quizzing Owl', name: 'Pub Quiz', art: 'owl' },
+];
+
+/** Short line under a pub's name: which pack it is and who it suits. */
+export const pubLine = (p: Pack) => `${p.name} · ${p.mode === 'team' ? 'for couples' : 'solo'}`;
 
 const AVATAR_BG = [
   'bg-type-target',
@@ -26,7 +39,6 @@ const AVATAR_BG = [
   'bg-type-rule',
   'bg-type-timer',
   'bg-type-vote',
-  'bg-brass',
 ];
 
 /** Stable avatar colour per player, so people recognise "their" colour across screens. */

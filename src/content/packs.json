@@ -9,7 +9,20 @@
     "price": "standard",
     "adult": false,
     "prominentSkip": false,
-    "colour": "sky",
+    "pub": "The Fighting Cocks",
+    "art": "rooster",
+    "landlord": "Rocco",
+    "landlordIntro": "Duels, grudges and rivals that come back to bite. Loser buys. Loser always buys.",
+    "quips": [
+      "Loser buys. Loser always buys.",
+      "Thumbs out. No mercy.",
+      "Grudges last longer than hangovers.",
+      "Winners drink too. They just smile more.",
+      "I didn’t see that. Do it again.",
+      "No crying at my bar.",
+      "Settle it like adults. Or don’t.",
+      "Rematch? Later. Drink first."
+    ],
     "cards": [
       {
         "id": "grudge.001",
@@ -438,7 +451,20 @@
     "price": "standard",
     "adult": false,
     "prominentSkip": true,
-    "colour": "rose",
+    "pub": "The Velvet Fox",
+    "art": "fox",
+    "landlord": "Reynard",
+    "landlordIntro": "Low lights, soft chairs and questions worth answering honestly. Bring someone you like.",
+    "quips": [
+      "Easy, darling. Take your time.",
+      "Lights down. Voices low.",
+      "I’d blush, if foxes could.",
+      "Go on. They’re waiting.",
+      "Charming. Absolutely charming.",
+      "Skip it if you like. I won’t tell.",
+      "Another glass? I insist.",
+      "Now that’s chemistry."
+    ],
     "cards": [
       {
         "id": "night.001",
@@ -866,7 +892,20 @@
     "price": "free",
     "adult": false,
     "prominentSkip": false,
-    "colour": "brass",
+    "pub": "The Jolly Badger",
+    "art": "badger",
+    "landlord": "Brock",
+    "landlordIntro": "Pull up a stool. Easy dares, daft duels and nothing you’ll regret in the morning.",
+    "quips": [
+      "Right, settle down. Your turn.",
+      "Pace yourselves. It’s a long night.",
+      "I’ve seen worse. Not much worse.",
+      "Mind the glasses.",
+      "Go on, it’s only a bit of fun.",
+      "Water’s free, you know.",
+      "Nobody leaves my pub thirsty.",
+      "That’s the spirit."
+    ],
     "cards": [
       {
         "id": "base.001",

@@ -8,7 +8,10 @@ intensity: 3
 price: standard
 adult: false
 prominentSkip: true
-colour: rose
+pub: The Velvet Fox
+art: fox
+landlord: Reynard
+landlordIntro: Low lights, soft chairs and questions worth answering honestly. Bring someone you like.
 ---
 
 # Nightcap
@@ -69,3 +72,14 @@ Content boundaries: suggestive, never explicit. No card instructs anyone to touc
 | night.048 | timer  | 4   | 2   | 1     | -    | 30  | {p1}: list things you find attractive about {teammate}. Fewer than five and you drink 1.                                               |
 | night.049 | timer  | 4   | 2   | 1     | -    | 30  | {p1}: try your best chat-up line on {teammate}. No smile and you drink 1.                                                              |
 | night.050 | timer  | 4   | 2   | 2     | -    | 60  | {p1}: tell the story of how you met {teammate} like a film trailer. No smile and you drink 2.                                          |
+
+## Landlord lines
+
+- Easy, darling. Take your time.
+- Lights down. Voices low.
+- I’d blush, if foxes could.
+- Go on. They’re waiting.
+- Charming. Absolutely charming.
+- Skip it if you like. I won’t tell.
+- Another glass? I insist.
+- Now that’s chemistry.

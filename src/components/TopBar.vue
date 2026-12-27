@@ -3,7 +3,8 @@
     <button v-if="back" class="icon-btn -ms-2" aria-label="Back" @click="goBack">
       <ArrowLeft :size="24" aria-hidden="true" />
     </button>
-    <h1 class="flex-1 text-2xl">{{ title }}</h1>
+    <h1 v-if="title" class="gilt flex-1 text-2xl">{{ title }}</h1>
+    <span v-else class="flex-1"></span>
     <slot />
   </header>
 </template>

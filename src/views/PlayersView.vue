@@ -1,6 +1,6 @@
 <template>
   <main class="screen">
-    <TopBar title="Who's playing?" />
+    <TopBar title="Who's playing?" :back="pubId ? `/pub/${pubId}` : '/'" />
 
     <form class="flex gap-2" @submit.prevent="addPlayer">
       <label for="player-name" class="flex-1">
@@ -16,11 +16,11 @@
           maxlength="20"
         />
       </label>
-      <button class="btn btn-brass shrink-0 px-4" aria-label="Add player">
+      <button class="btn btn-gilt shrink-0 px-4" aria-label="Add player">
         <UserPlus :size="22" aria-hidden="true" />
       </button>
     </form>
-    <p v-if="error" class="text-type-target mt-2 font-semibold" role="alert">{{ error }}</p>
+    <p v-if="error" class="text-alert mt-2 font-semibold" role="alert">{{ error }}</p>
 
     <TransitionGroup tag="ul" name="chip" class="mt-5 flex flex-col gap-2" aria-label="Players">
       <li v-for="p in players" :key="p.id" class="panel flex items-center gap-3 py-2 ps-3 pe-1">
@@ -42,11 +42,11 @@
         <template v-if="players.length < 2"> · add at least 2</template>
       </p>
       <button
-        class="btn btn-brass w-full"
+        class="btn btn-gilt w-full"
         :disabled="players.length < 2"
-        @click="router.push('/packs')"
+        @click="router.push(pubId ? `/pub/${pubId}` : '/')"
       >
-        Choose a pack
+        {{ pubId ? 'Back to the pub' : 'Pick a pub' }}
       </button>
     </div>
   </main>
@@ -55,13 +55,15 @@
 <script setup lang="ts">
   import { ref } from 'vue';
   import { storeToRefs } from 'pinia';
-  import { useRouter } from 'vue-router';
+  import { useRoute, useRouter } from 'vue-router';
   import { UserPlus, X } from 'lucide-vue-next';
   import TopBar from '@/components/TopBar.vue';
   import PlayerAvatar from '@/components/PlayerAvatar.vue';
   import { usePlayersStore } from '@/stores/players.store';
 
   const router = useRouter();
+  // Set when we arrive from a pub, so we can send players straight back to it.
+  const pubId = useRoute().query.pub as string | undefined;
   const store = usePlayersStore();
   const { players } = storeToRefs(store);
   const { remove } = store;
