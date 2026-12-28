@@ -1,3 +1,9 @@
+## [1.3.1](https://github.com/Greener-Games/last-orders/compare/v1.3.0...v1.3.1) (2026-12-28)
+
+### Bug Fixes
+
+- redraw Saucy Magpie sign to match the pub sign template ([c2de4b6](https://github.com/Greener-Games/last-orders/commit/c2de4b6286bcc2c2797550f0421543f1b959ff6a))
+
 # [1.3.0](https://github.com/Greener-Games/last-orders/compare/v1.2.0...v1.3.0) (2026-12-27)
 
 ### Features
