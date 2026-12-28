@@ -1,6 +1,6 @@
 // Builds content/packs/*.md (Obsidian-friendly source) into src/content/packs.json.
 // Fails on any content-policy breach, so a bad pack can't reach the app.
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -17,6 +17,40 @@ const PLACEHOLDERS = {
 };
 const ARTS = ['badger', 'rooster', 'fox', 'owl', 'monkey', 'magpie'];
 const MIN_QUIPS = 5;
+const pubsDir = join(root, 'public/pubs');
+// Sign size from docs/ART_GUIDE.md: the whole generation resized, never cropped.
+const SIGN_SIZE = { width: 600, height: 804 };
+
+/** Reads a WebP's pixel size from its header, so art can be checked without an image library. */
+function webpSize(buf) {
+  if (buf.toString('ascii', 0, 4) !== 'RIFF' || buf.toString('ascii', 8, 12) !== 'WEBP')
+    return null;
+  const chunk = buf.toString('ascii', 12, 16);
+  if (chunk === 'VP8 ')
+    return { width: buf.readUInt16LE(26) & 0x3fff, height: buf.readUInt16LE(28) & 0x3fff };
+  if (chunk === 'VP8L') {
+    const bits = buf.readUInt32LE(21);
+    return { width: (bits & 0x3fff) + 1, height: ((bits >> 14) & 0x3fff) + 1 };
+  }
+  if (chunk === 'VP8X')
+    return { width: buf.readUIntLE(24, 3) + 1, height: buf.readUIntLE(27, 3) + 1 };
+  return null;
+}
+
+/** Checks a pub's sign and painting exist and the sign matches the shared template size. */
+function checkArt(art, errors) {
+  for (const kind of ['sign', 'paint']) {
+    if (!existsSync(join(pubsDir, `${art}-${kind}.webp`)))
+      errors.push(`missing public/pubs/${art}-${kind}.webp (see docs/ART_GUIDE.md)`);
+  }
+  const sign = join(pubsDir, `${art}-sign.webp`);
+  if (!existsSync(sign)) return;
+  const size = webpSize(readFileSync(sign));
+  if (!size || size.width !== SIGN_SIZE.width || size.height !== SIGN_SIZE.height)
+    errors.push(
+      `${art}-sign.webp must be ${SIGN_SIZE.width}x${SIGN_SIZE.height}, is ${size ? `${size.width}x${size.height}` : 'unreadable'} (see docs/ART_GUIDE.md)`,
+    );
+}
 
 function parseFrontmatter(text, file) {
   const match = text.match(/^---\n([\s\S]*?)\n---/);
@@ -71,6 +105,7 @@ function validate(pack, file) {
   const ids = new Set();
   if (!['solo', 'team'].includes(pack.mode)) errors.push(`mode must be solo or team`);
   if (!ARTS.includes(pack.art)) errors.push(`art must be one of ${ARTS.join(', ')}`);
+  else checkArt(pack.art, errors);
   for (const key of ['pub', 'landlord', 'landlordIntro'])
     if (!pack[key]) errors.push(`missing ${key} in frontmatter`);
   if (pack.quips.length < MIN_QUIPS)
